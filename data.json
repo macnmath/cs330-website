@@ -1,0 +1,150 @@
+[
+    {
+        "article_title": "Bilbo Baggins",
+        "id": "bilbo",
+        "sections": [
+            {
+                "section_title": "_",
+                "paragraphs": [
+                    {
+                        "text": "Bilbo Baggins is a Hobbit that lives in the Shire in the Third Age. Bilbo was the protagonist of The Hobbit (novel), and is a minor character in The Fellowship of the Ring and the Return of the King. Bilbo is the uncle of Frodo Baggins"
+                    },
+                    {
+                        "text": "Bilbo is the author of the in-universe book There and Back Again"
+                    }
+                ]
+            },
+            {
+                "section_title": "Biography",
+                "spoiler_type": "linear",
+                "paragraphs": [
+                    {
+                        "text": "Bilbo Baggins was born in the year 2890. His father, Bungo Baggins, constructed the luxurious Bag End house in The Shire. Bilbo resided there for many years",
+                        "id": 1
+                    },
+                    {
+                        "text": "In 2941, Bilbo was visited by his friend, Gandalf  whom he had not seen for quite some time, outside his home at Bag End. Gandalf offered Bilbo the chance to go on an adventure, but Bilbo flatly refused. He says 'good morning' and then goes inside",
+                        "book_spoiled": "hobbit",
+                        "chapter_spoils": 1,
+                        "id": 2
+                    },
+                    {
+                        "text": "Undeterred, Gandalf continued in his plan, sending thirteen Dwarves, led by Thorin II, to Bag End the very day. These Dwarves, needing an additional member for their company, initially came by pairs, and lastly with Gandalf, who had himself selected Bilbo as the best person for the Dwarves' job. The Dwarves explained to Bilbo their background and purpose; that they were among the Dwarves of Erebor who had been forced from Erebor when the dragon Smaug attacked and taken up residence there. They now had determined to reclaim the mountain and needed a 'burglar' to help them in situations requiring stealth. Bilbo reluctantly agreed to go",
+                        "book_spoiled": "hobbit",
+                        "chapter_spoils": 1,
+                        "id": 3
+                    },
+                    {
+                        "text": "The party travelled to the Lone-lands along high hills and beside castles. After approximately one month since their outset, Gandalf disappeared. Óin and Glóin failed to make a fire during a rainy night, and Balin spotted a fire in the distance, which was rare in those regions, and sent Bilbo to investigate. At the fire were three Stone-trolls, Tom, Bert, and William. Bilbo attempted to snatch something from the trolls to bring back to the Dwarves, to show that he was a first-class burglar. He got captured, and was nearly roasted alive. However, Bilbo is able to stall out long enough to allow Gandalf to arrive again, and he saves the party.",
+                        "book_spoiled": "hobbit",
+                        "chapter_spoils": 2,
+                        "id": 4
+                    },
+                    {
+                        "text": "After rescuing the party, Bilbo and the party went to the Trolls Lair. Bilbo picked up an Elvish dagger from the trolls' collection, no longer than a small knife in size, which he would later name Sting. He kept it with him for the rest of his adventure, wearing it inside his breeches.",
+                        "book_spoiled": "hobbit",
+                        "chapter_spoils": 2,
+                        "id": 5
+                    },
+                    {
+                        "text": "Bilbo and his companions travelled to the High Pass of the Misty Mountains. They took shelter in what appeared to be a cave, but was actually an entrance to the cave of the goblins. With Gandalf's help, the party escapes, but Bilbo was left behind in the struggle.",
+                        "book_spoiled": "hobbit",
+                        "chapter_spoils": 4,
+                        "id": 6
+                    },
+                    {
+                        "text": "Bilbo finds himself alone in the middle of a cave. He stumbles upon the <a link='the-one-ring'>One Ring</a>, forged by Sauron, and picks it up. He then encounters Gollum, who had been in possession of the Ring for over five hundred years. The two challenged each other to a Riddle-game with the condition that Gollum would show the way out if Bilbo won. However, Gollum was not satisfied with Bilbo's final riddle, and while mourning his loss, found that his Ring was gone. Gollum then realized the answer to Bilbo's riddle, 'What have I got in my pocket?' and paddled back on his boat towards Bilbo, who he then accused of stealing his precious, but Bilbo had vanished.",
+                        "spoiled": [ {"book": "hobbit", "chapter": 5}, {"book": "fellowship", "chapter": 2}],
+                        "id": 7,
+                        "alternates": [8]
+                    },
+                    {
+                        "is_alternate": "yes",
+                        "text": "Bilbo finds himself alone in the middle of a cave. He stumbles upon a <a link='bilbo-ring'>ring</a> and picks it up. He then encounters Gollum. The two challenged each other to a Riddle-game with the condition that Gollum would show the way out if Bilbo won. However, Gollum was not satisfied with Bilbo's final riddle, and while mourning his loss, found that his ring was gone. Gollum then realized the answer to Bilbo's riddle, 'What have I got in my pocket?' and paddled back on his boat towards Bilbo, who he then accused of stealing his precious, but Bilbo had vanished.",
+                        "book_spoiled": "hobbit",
+                        "chapter_spoils": 5,
+                        "id": 8
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "article_title": "Bilbo's Ring",
+        "id": "bilbo-ring",
+        "spoiler-alternate": "one-ring",
+        "sections": [
+            {
+                "section_title": "_",
+                "paragraphs": [
+                    {
+                        "text": "Bilbo's Ring is a magical small gold ring. The ring was found by Bilbo in the Misty Mountains in Chapter 5 of the Hobbit. "
+                    }
+                ]
+            },
+            {
+                "section_title": "Appearance",
+                "paragraphs": [
+                    {
+                        "text": "Bilbo's Ring is a small gold ring with no visible gems or engravings"
+                    }
+                ]
+            },
+            {
+                "section_title": "History",
+                "paragraphs": [
+                    {
+                        "text": "When <a link='bilbo'>Bilbo</a> is separated from Thorin in the Misty Mountains, Bilbo stumbles upon the ring, picks it up and puts it in his pocket. This ring actually belongs to Gollum, though Bilbo does not realize this yet.",
+                        "book_spoiled": "hobbit",
+                        "chapter_spoils": 5,
+                        "id": 1
+                    },
+                    {
+                        "text": "Gollum challenges Bilbo to a riddle contest, promising to show the way out if Bilbo wins and to eat him if Bilbo loses. When Bilbo asks a final question—'What have I got in my pocket?'—Gollum cannot guess it and goes to fetch the ring from a hiding spot on his island, only to find it missing. Realizing Bilbo has taken it, Gollum tries to ambush him at the exit tunnel. Bilbo accidentally slips the ring onto his finger, becomes invisible, follows Gollum to the back gate of the mountains, and leaps over him to escape into the open air.",
+                        "book_spoiled": "hobbit",
+                        "chapter_spoils": 5,
+                        "id": 2
+                    },
+                    {
+                        "text": "The next time Bilbo uses the ring is during the group's journey through the dark forest of Mirkwood. When Bilbo gets captured by a giant spider, Bilbo slays the spider and puts on the ring to look for the dwarves. Bilbo uses the ring to throw stones to scare off the spiders and free the dwarves",
+                        "book_spoiled": "hobbit",
+                        "chapter_spoils": 8,
+                        "id": 3
+                    },
+                    {
+                         "text": "Bilbo uses the ring again to avoid capture by the Elves as they escape Mirkwood. He uses the invisibility to follow the elves to the cave palace of the Elvenking. Bilbo passes messages between Thorin and the rest of the dwarves, and uses the information gained to divise a plan to escape the palace, which is successful.",
+                        "book_spoiled": "hobbit",
+                        "chapter_spoils": 9,
+                        "id": 4
+                    },
+                    {
+                        "text": "When Bilbo is asked to steal the Arkenstone from the dragon Smaug, Bilbo uses the ring's invisibility to attempt to sneak past Smaug. Although Smaug cannot see Bilbo, Smaug can smell him, thus complicating his plans. Despite this, Bilbo is able to escape",
+                        "book_spoiled": "hobbit",
+                        "chapter_spoils": 12,
+                        "id": 5
+                    },
+                    {
+                         "text": "Bilbo uses the ring again after the dwarves take the mountain, where he uses the invisibility to sneak past the dwarves, take the Arkenstone, and smuggle it out to give to the elves for negotiation. Bilbo also uses the ring to avoid combat in the Battle of Five Armies.",
+                        "book_spoiled": "hobbit",
+                        "chapter_spoils": 17,
+                        "id": 6
+                    },
+                    {
+                        "text": "After the quest concludes and Bilbo receives his share of the treasure, he brings the ring home with him to Bag End in the Shire. He keeps its existence quiet from almost everyone, occasionally using it for small conveniences such as dodging unwelcome visitors.",
+                        "book_spoiled": "hobbit",
+                        "chapter_spoils": 19,
+                        "id": 7
+                    }
+                ]
+            },
+            {
+                "section_title": "Powers",
+                "paragraphs": [
+                    {
+                        "text": "Placing the ring onto a finger makes the wearer unseen by others, even in daylight—though in bright sunlight the wearer still casts a faint, wobbly shadow."
+                    }
+                ]
+            }
+        ]
+    }
+]
