@@ -79,7 +79,14 @@
                 "section_title": "_",
                 "paragraphs": [
                     {
-                        "text": "Bilbo's Ring is a magical small gold ring. The ring was found by Bilbo in the Misty Mountains in Chapter 5 of the Hobbit. "
+                        "text": "Bilbo's Ring is a magical small gold ring. The ring was found by Bilbo in the Misty Mountains in Chapter 5 of the Hobbit.",
+                        "id": 1
+                    },
+                    {
+                        "text": "This article is incomplete. For more information, see <a link='one-ring'>The One Ring</a>",
+                        "id": 2,
+                        "book_spoiled": "fellowship",
+                        "chapter_spoils": 2
                     }
                 ]
             },
@@ -98,43 +105,43 @@
                         "text": "When <a link='bilbo'>Bilbo</a> is separated from Thorin in the Misty Mountains, Bilbo stumbles upon the ring, picks it up and puts it in his pocket. This ring actually belongs to Gollum, though Bilbo does not realize this yet.",
                         "book_spoiled": "hobbit",
                         "chapter_spoils": 5,
-                        "id": 1
+                        "id": 3
                     },
                     {
                         "text": "Gollum challenges Bilbo to a riddle contest, promising to show the way out if Bilbo wins and to eat him if Bilbo loses. When Bilbo asks a final question—'What have I got in my pocket?'—Gollum cannot guess it and goes to fetch the ring from a hiding spot on his island, only to find it missing. Realizing Bilbo has taken it, Gollum tries to ambush him at the exit tunnel. Bilbo accidentally slips the ring onto his finger, becomes invisible, follows Gollum to the back gate of the mountains, and leaps over him to escape into the open air.",
                         "book_spoiled": "hobbit",
                         "chapter_spoils": 5,
-                        "id": 2
+                        "id": 4
                     },
                     {
                         "text": "The next time Bilbo uses the ring is during the group's journey through the dark forest of Mirkwood. When Bilbo gets captured by a giant spider, Bilbo slays the spider and puts on the ring to look for the dwarves. Bilbo uses the ring to throw stones to scare off the spiders and free the dwarves",
                         "book_spoiled": "hobbit",
                         "chapter_spoils": 8,
-                        "id": 3
+                        "id": 5
                     },
                     {
                          "text": "Bilbo uses the ring again to avoid capture by the Elves as they escape Mirkwood. He uses the invisibility to follow the elves to the cave palace of the Elvenking. Bilbo passes messages between Thorin and the rest of the dwarves, and uses the information gained to divise a plan to escape the palace, which is successful.",
                         "book_spoiled": "hobbit",
                         "chapter_spoils": 9,
-                        "id": 4
+                        "id": 6
                     },
                     {
                         "text": "When Bilbo is asked to steal the Arkenstone from the dragon Smaug, Bilbo uses the ring's invisibility to attempt to sneak past Smaug. Although Smaug cannot see Bilbo, Smaug can smell him, thus complicating his plans. Despite this, Bilbo is able to escape",
                         "book_spoiled": "hobbit",
                         "chapter_spoils": 12,
-                        "id": 5
+                        "id": 7
                     },
                     {
                          "text": "Bilbo uses the ring again after the dwarves take the mountain, where he uses the invisibility to sneak past the dwarves, take the Arkenstone, and smuggle it out to give to the elves for negotiation. Bilbo also uses the ring to avoid combat in the Battle of Five Armies.",
                         "book_spoiled": "hobbit",
                         "chapter_spoils": 17,
-                        "id": 6
+                        "id": 8
                     },
                     {
                         "text": "After the quest concludes and Bilbo receives his share of the treasure, he brings the ring home with him to Bag End in the Shire. He keeps its existence quiet from almost everyone, occasionally using it for small conveniences such as dodging unwelcome visitors.",
                         "book_spoiled": "hobbit",
                         "chapter_spoils": 19,
-                        "id": 7
+                        "id": 9
                     }
                 ]
             },
