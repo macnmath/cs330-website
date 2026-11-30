@@ -166,11 +166,15 @@ function appendInline(container, text, pages) {
 
     if (target && cleanTitle(target)) {
       const title = cleanTitle(target);
+      const text = label || title;
       const page = findPage(pages, title);
-      if (!page || visibleAtProgress(page)) {
-        const exists = page || titleKey(title) === titleKey(mainTitle);
-        if (!exists && !canEdit) container.append(label || title);
-        else container.append(link(label || title, exists ? pageHref(title) : newPageHref(title), exists ? '' : 'missing-link'));
+      const exists = page || titleKey(title) === titleKey(mainTitle);
+
+      if (!exists && !canEdit) {
+        // Missing page, and readers can't create it
+        container.append(text);
+      } else {
+        container.append(link(text, exists ? pageHref(title) : newPageHref(title), exists ? '' : 'missing-link'));
       }
     } else if (quotes) {
       const emphasis = element(quotes.length === 2 ? 'em' : 'strong');
@@ -215,6 +219,8 @@ function wikitextBlocks(lines) {
 }
 
 function renderWikitext(source, pages, revealParagraphs = false) {
+  console.log(source);
+  console.log(pages);
   const wrapper = element('div', undefined, 'wikitext');
   for (const block of wikitextBlocks(source.split(/\r?\n/))) {
     if (!revealParagraphs && block.annotation && !visibleAtProgress(block.annotation)) continue;
@@ -227,7 +233,9 @@ function renderWikitext(source, pages, revealParagraphs = false) {
       }
       if (!node.childElementCount) continue;
     } else {
+      console.log(block);
       appendInline(node, block.text.join(' '), pages);
+      console.log(node);
       if (!node.textContent.trim() && !node.querySelector('a')) continue;
     }
     wrapper.append(node);
