@@ -60,6 +60,7 @@
                     },
                     {
                         "is_alternate": "yes",
+                        "original": 7,
                         "text": "Bilbo finds himself alone in the middle of a cave. He stumbles upon a <a link='bilbo-ring'>ring</a> and picks it up. He then encounters Gollum. The two challenged each other to a Riddle-game with the condition that Gollum would show the way out if Bilbo won. However, Gollum was not satisfied with Bilbo's final riddle, and while mourning his loss, found that his ring was gone. Gollum then realized the answer to Bilbo's riddle, 'What have I got in my pocket?' and paddled back on his boat towards Bilbo, who he then accused of stealing his precious, but Bilbo had vanished.",
                         "book_spoiled": "hobbit",
                         "chapter_spoils": 5,
@@ -142,6 +143,113 @@
                 "paragraphs": [
                     {
                         "text": "Placing the ring onto a finger makes the wearer unseen by others, even in daylight—though in bright sunlight the wearer still casts a faint, wobbly shadow."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "article_title": "The One Ring",
+        "id": "one-ring",
+        "spoiler-free-alternate": "bilbo-ring",
+        "sections": [
+            {
+                "section_title": "_",
+                "paragraphs": [
+                    {
+                        "text": "The One Ring, also known as Isildur's Bane and the Ring of Power, was among the most powerful artifacts ever created in Middle-earth. It was crafted by the Dark Lord Sauron in the fire of Orodruin (usually known as Mount Doom), about halfway into the Second Age. Sauron's intent was to enhance his own power and exercise control over the other Rings of Power to subjugate the elves and the other races."
+                    }
+                ]
+            },
+            {
+                "section_title": "History",
+                "paragraphs": [
+                    {
+                        "text": "During the Second Age, Sauron forged the One Ring in the fires of Mount Doom, and poured much of his own strength and power into it. Sauron plotted to use the One Ring to enslave the elves and conquer the world by bending the will of the bearers of the Rings of Power.",
+                        "book_spoiled": "fellowship",
+                        "chapter_spoils": 14,
+                        "id": 1
+                    },
+                    {
+                        "text": "Sauron was defeated by the last alliance of Elves and Men, and Sauron's hand was cut off by Isildur. Isildur did not destroy the ring, however, instead keeping it as a spoil of the war. The ring is said to have slipped off Isildur's finger and got lost to time",
+                        "book_spoiled": "fellowship",
+                        "chapter_spoils": 14,
+                        "id": 2
+                    },
+                    {
+                        "text": "Thousands of years later, two hobbits, Smeagol and Deagol, found the One Ring while fishing in a river. Smeagol strangled Deagol to obtain the ring. Sméagol, after being exiled from his home, sought shelter deep beneath the Misty Mountains. Sméagol was given extended life and changed by the Ring's influence such that over four and a half centuries, he transformed into the creature known as Gollum, who treasured the ring deeply.",
+                        "book_spoiled": "two-towers",
+                        "chapter_spoils": 13,
+                        "id": 3,
+                        "alternates": [4]
+                    },
+                    {
+                        "is_alternate": "yes",
+                        "original": 3,
+                        "text": "The ring came into Gollum's possession at some point during the Third Age. Gollum treasures the ring deeply, having been corrupted by his influence over the previous 500 years",
+                        "book_spoiled": "fellowship",
+                        "chapter_spoils": 2,
+                        "id": 4
+                    },
+                    {
+                        "text": "When <a link='bilbo'>Bilbo</a> is separated from Thorin in the Misty Mountains, Bilbo stumbles upon the One Ring, without knowing the history behind it or what power it holds. Bilbo picks it up and puts it in his pocket.",
+                        "book_spoiled": "hobbit",
+                        "chapter_spoils": 5,
+                        "id": 5
+                    },
+                    {
+                        "text": "Gollum challenges Bilbo to a riddle contest, promising to show the way out if Bilbo wins and to eat him if Bilbo loses. When Bilbo asks a final question—'What have I got in my pocket?'—Gollum cannot guess it and goes to fetch the One Ring from a hiding spot on his island, only to find it missing. Realizing Bilbo has taken it, Gollum tries to ambush him at the exit tunnel. Bilbo accidentally slips the ring onto his finger, becomes invisible, follows Gollum to the back gate of the mountains, and leaps over him to escape into the open air.",
+                        "book_spoiled": "hobbit",
+                        "chapter_spoils": 5,
+                        "id": 6
+                    },
+                    {
+                        "text": "Bilbo uses the One Ring several times throughout his journey. The next time Bilbo uses the ring is during the group's journey through the dark forest of Mirkwood. When Bilbo gets captured by a giant spider, Bilbo slays the spider and puts on the ring to look for the dwarves. Bilbo uses the ring to throw stones to scare off the spiders and free the dwarves",
+                        "book_spoiled": "hobbit",
+                        "chapter_spoils": 8,
+                        "id": 7
+                    },
+                    {
+                         "text": "Bilbo uses the ring again to avoid capture by the Elves as they escape Mirkwood. He uses the invisibility to follow the elves to the cave palace of the Elvenking. Bilbo passes messages between Thorin and the rest of the dwarves, and uses the information gained to divise a plan to escape the palace, which is successful.",
+                        "book_spoiled": "hobbit",
+                        "chapter_spoils": 9,
+                        "id": 8
+                    },
+                    {
+                        "text": "When Bilbo is asked to steal the Arkenstone from the dragon Smaug, Bilbo uses the ring's invisibility to attempt to sneak past Smaug. Although Smaug cannot see Bilbo, Smaug can smell him, thus complicating his plans. Despite this, Bilbo is able to escape",
+                        "book_spoiled": "hobbit",
+                        "chapter_spoils": 12,
+                        "id": 9
+                    },
+                    {
+                         "text": "Bilbo uses the ring again after the dwarves take the mountain, where he uses the invisibility to sneak past the dwarves, take the Arkenstone, and smuggle it out to give to the elves for negotiation. Bilbo also uses the ring to avoid combat in the Battle of Five Armies.",
+                        "book_spoiled": "hobbit",
+                        "chapter_spoils": 17,
+                        "id": 10
+                    },
+                    {
+                        "text": "After the quest concludes and Bilbo receives his share of the treasure, he brings the ring home with him to Bag End in the Shire. He keeps its existence quiet from almost everyone, occasionally using it for small conveniences such as dodging unwelcome visitors.",
+                        "book_spoiled": "hobbit",
+                        "chapter_spoils": 19,
+                        "id": 11
+                    },
+                    {
+                        "text": "At Bilbo's 111st birthday, Bilbo announces he is leaving The Shire for Rivendell. During the announcement, he uses the ring to disappear as a magic trick. Gandalf confronts him afterwards, and asks for Bilbo to give the ring to Frodo.  became extremely reluctant to pass the Ring to his nephew, and his obstinacy over the issue led Gandalf to confront him directly about the Ring. At this point, though Gandalf did not yet know exactly what the Ring was, he could tell that it was both evil and gaining a great deal of influence over his old friend. As such, he advised Bilbo in the strongest terms to give the Ring to Frodo. However, Bilbo became uncharacteristically angry with Gandalf, and argued intensely with him over the matter. After a very stern warning from Gandalf, Bilbo realized that the wizard was right about the Ring's negative impact on his well-being. With Gandalf's aid and advice, Bilbo managed to give up the Ring willingly. He then departed from The Shire, and Frodo came into possession of the Ring.",
+                        "book_spoiled": "fellowship",
+                        "chapter_spoils": 2,
+                        "id": 12
+                    },
+                    {
+                        "text": "Gandalf, worried about the impact that the ring had on Bilbo, started to investigate. He started to investigate and found that Sauron had captured Gollum, took him to Mordor, and gave Sauron information that the ring was in the Shire. Gandalf also found the inscription embedded in the ring. He goes to the shire to seek it out.",
+                        "book_spoiled": "fellowship",
+                        "chapter_spoils": 2,
+                        "id": 13
+                    },
+                    {
+                        "text": "Gandalf then hastened to The Shire and confirmed his suspicions by tossing the ring into the fire; the ring was indeed the One Ring. Gandalf explains the ring's history to Frodo, including the known details of Gollum, and explains that they need to destroy it as quickly as possible.",
+                        "book_spoiled": "fellowship",
+                        "chapter_spoils": 2,
+                        "id": 14
                     }
                 ]
             }
