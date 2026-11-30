@@ -146,8 +146,9 @@ function reachedMilestone(milestone) {
 }
 
 function visibleAtProgress({ start_at = 'always', stop_at }) {
+  const reachedAll = (milestones) => milestones.split(',').every(reachedMilestone);
   return revealEntireWiki ||
-    ((start_at === 'always' || reachedMilestone(start_at)) && (!stop_at || !reachedMilestone(stop_at)));
+    ((start_at === 'always' || reachedAll(start_at)) && (!stop_at || !reachedAll(stop_at)));
 }
 
 function setReadingAnswers(answers) {

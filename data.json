@@ -53,7 +53,7 @@
                         "id": 6
                     },
                     {
-                        "text": "Bilbo finds himself alone in the middle of a cave. He stumbles upon the <a link='the-one-ring'>One Ring</a>, forged by Sauron, and picks it up. He then encounters Gollum, who had been in possession of the Ring for over five hundred years. The two challenged each other to a Riddle-game with the condition that Gollum would show the way out if Bilbo won. However, Gollum was not satisfied with Bilbo's final riddle, and while mourning his loss, found that his Ring was gone. Gollum then realized the answer to Bilbo's riddle, 'What have I got in my pocket?' and paddled back on his boat towards Bilbo, who he then accused of stealing his precious, but Bilbo had vanished.",
+                        "text": "Bilbo finds himself alone in the middle of a cave. He stumbles upon the <a link='one-ring'>One Ring</a>, forged by Sauron, and picks it up, although he does not know that yet. He then encounters Gollum, who had been in possession of the Ring for over five hundred years. The two challenged each other to a Riddle-game with the condition that Gollum would show the way out if Bilbo won. However, Gollum was not satisfied with Bilbo's final riddle, and while mourning his loss, found that his Ring was gone. Gollum then realized the answer to Bilbo's riddle, 'What have I got in my pocket?' and paddled back on his boat towards Bilbo, who he then accused of stealing his precious, but Bilbo had vanished.",
                         "spoiled": [ {"book": "hobbit", "chapter": 5}, {"book": "fellowship", "chapter": 2}],
                         "id": 7,
                         "alternates": [8]
