@@ -54,18 +54,10 @@ def quiz_answers(value):
     for index, answer in enumerate(value):
         if not isinstance(answer, dict) or answer.get("status") not in ("None", "Started", "Finished"):
             raise ValueError
-        if index and answers[-1].get("more") != "Yes":
-            raise ValueError
         chapter = answer.get("chapter", 0)
-        more = answer.get("more")
         if type(chapter) is not int or not 0 <= chapter <= CHAPTER_LIMITS[index]:
             raise ValueError
-        if more not in (None, "Yes", "No") or (more and index == len(CHAPTER_LIMITS) - 1):
-            raise ValueError
-        item = {"status": answer["status"], "chapter": chapter}
-        if more:
-            item["more"] = more
-        answers.append(item)
+        answers.append({"status": answer["status"], "chapter": chapter})
     return answers
 
 

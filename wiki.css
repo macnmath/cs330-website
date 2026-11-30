@@ -180,7 +180,7 @@ button, summary { cursor: pointer; }
 
 .site-layout {
   display: grid;
-  grid-template-columns: 14rem minmax(0, 1fr);
+  grid-template-columns: 18rem minmax(0, 1fr);
   align-items: start;
   gap: 2rem;
   min-height: calc(100vh - 10rem);
@@ -289,15 +289,14 @@ button, summary { cursor: pointer; }
 .reading-progress summary::before { transform: rotate(90deg); }
 .reading-progress[open] summary::before { transform: rotate(180deg); }
 .reading-progress p { margin: .55rem 0 .8rem; color: var(--muted); font-size: .875rem; }
-.quiz-book { display: grid; gap: .85rem; margin-top: .9rem; }
-.quiz-book + .quiz-book { padding-top: .9rem; border-top: 1px solid var(--line); }
-.quiz-question { min-inline-size: 0; padding: 0; margin: 0; border: 0; }
-.quiz-question legend, .quiz-chapter label { padding: 0; font-size: .875rem; font-weight: 650; }
-.quiz-options { display: flex; flex-wrap: wrap; gap: .3rem; margin-top: .4rem; }
+.reading-progress .quiz-prompt { margin: .85rem 0 .7rem; color: var(--ink); font-weight: 650; }
+.quiz-question { min-inline-size: 0; padding: 0; margin: 0 0 .75rem; border: 0; }
+.quiz-question legend { padding: 0; font-size: .875rem; font-weight: 650; }
+.quiz-options { display: flex; flex-wrap: wrap; gap: .3rem; margin-top: .35rem; }
 .quiz-options label { cursor: pointer; }
 .quiz-options span {
   display: block;
-  padding: .35rem .42rem;
+  padding: .35rem .55rem;
   border: 1px solid #a5ac9e;
   border-radius: 3px;
   background: var(--paper);
@@ -307,7 +306,8 @@ button, summary { cursor: pointer; }
 .quiz-options label:hover span { border-color: var(--green); }
 .quiz-options input:checked + span { background: var(--green); color: #fff; border-color: var(--green); }
 .quiz-options input:focus-visible + span { outline: 2px solid #9b651f; outline-offset: 2px; }
-.quiz-chapter { display: grid; gap: .35rem; }
+.quiz-chapter { display: grid; gap: .35rem; margin-top: .85rem; }
+.quiz-chapter label { font-size: .875rem; font-weight: 650; }
 .quiz-chapter input { margin: 0; width: 100%; accent-color: var(--green); }
 .quiz-chapter output { font-size: .875rem; color: var(--muted); }
 #collapse-quiz {

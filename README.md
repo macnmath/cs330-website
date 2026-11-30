@@ -17,7 +17,7 @@ Editors can select **Delete article** on an existing article’s **Edit** page. 
 
 Saved pages live in the server’s `wiki.sqlite3` database and survive closing the browser or restarting the server. If you saved pages in the earlier version, open the wiki on the same browser and URL. Use **Import browser edits** when it appears to copy those pages into the database. The import skips titles already in the database.
 
-The reading quiz starts with *The Hobbit* and offers a chapter slider for books you’ve started. Use **Log in** to the right of search to open the sign-in page. You can also create an account there. The session cookie keeps you signed in for 30 days or until you log out. The browser stores guest answers in a cookie. When you sign in to an account that has never saved quiz progress, the wiki imports those answers and clears the guest copy after saving. **Restart quiz** clears the current answers and takes you back to the first question.
+The reading quiz shows **None**, **Started**, and **Finished** buttons for each book, with **None** selected by default. Each book marked **Started** gets its own chapter slider. Use **Log in** to the right of search to open the sign-in page. You can also create an account there. The session cookie keeps you signed in for 30 days or until you log out. The browser stores guest answers in a cookie. When you sign in to an account that has never saved quiz progress, the wiki imports those answers and clears the guest copy after saving. **Restart quiz** resets all books to **None**.
 
 ### Set reading visibility
 
@@ -43,7 +43,7 @@ Select **Don’t warn me again** and then **Proceed anyway** to skip future spoi
 ### 2. Build the wiki shell and progress quiz
 
 - Put search at the top, the collapsible reading quiz on the left, and the article on the right.
-- The quiz asks about *The Hobbit* first and advances through the *Lord of the Rings* volumes when the reader answers **Yes**. **Started** reveals a chapter slider. **No** or an answer for the final volume completes the quiz.
+- The quiz asks about *The Hobbit* and the three *Lord of the Rings* volumes together. Each book starts at **None**, and **Started** reveals a chapter slider for that book.
 - Treat unanswered questions as zero completed chapters. Let readers browse immediately and show a small notice that answering the quiz unlocks more details. Save answers locally, update the current article and search results immediately, and reapply filters when progress moves backward.
 
 ### 3. Apply spoiler rules to articles and links

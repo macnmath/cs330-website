@@ -38,10 +38,13 @@
       </nav>
       <details class="reading-progress" id="reading-progress">
         <summary>Reading progress quiz</summary>
-        <div id="progress-fields"></div>
+        <div id="progress-fields">
+          <p class="quiz-prompt">How much of each book have you read?</p>
+          <div id="quiz-books"></div>
+        </div>
         <button id="restart-quiz" class="button" type="button" hidden>Restart quiz</button>
         <button id="retry-progress" class="button" type="button" hidden>Retry save</button>
-        <button id="collapse-quiz" type="button" hidden>Close quiz</button>
+        <button id="collapse-quiz" type="button">Close quiz</button>
         <p class="progress-status" id="progress-status" role="status"></p>
       </details>
       <label class="spoiler-setting" id="spoiler-setting" hidden>
