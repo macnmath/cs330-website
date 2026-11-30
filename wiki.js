@@ -98,6 +98,152 @@ function requestPages(entry) {
   return requestJson('/api/pages', entry);
 }
 
+// ----- Read-only fallback: build the page list from data.json -----
+// Used when the wiki server isn't running (for example on GitHub Pages).
+// Follows the same rules as import_data.py, so both produce the same pages.
+
+let staticSite = false;
+let staticPages;
+
+function dataMilestone(book, chapter, where) {
+  const index = books.findIndex(({ id }) => id === book);
+  if (index < 0 || !Number.isInteger(chapter) || chapter < 1 || chapter > books[index].chapters) {
+    throw new Error(`${where}: "${book}:${chapter}" is not a valid book and chapter`);
+  }
+  return { index, chapter, value: `${book}:${chapter}` };
+}
+
+// Where an item starts showing. A "spoiled" list uses its latest milestone in reading order.
+function dataSpoilerPoint(item, where) {
+  const points = [];
+  if ('book_spoiled' in item || 'chapter_spoils' in item) points.push([item.book_spoiled, item.chapter_spoils]);
+  for (const entry of item.spoiled ?? []) points.push([entry.book, entry.chapter]);
+  const parsed = points.map(([book, chapter]) => dataMilestone(book, chapter, where));
+  parsed.sort((a, b) => b.index - a.index || b.chapter - a.chapter);
+  return parsed[0]?.value ?? null;
+}
+
+function checkDataRange(start, stop, where) {
+  if (!start || !stop) return;
+  const [startBook, first] = start.split(':');
+  const [stopBook, last] = stop.split(':');
+  if (startBook === stopBook && Number(first) >= Number(last)) {
+    throw new Error(`${where}: stop point ${stop} must come after start point ${start}`);
+  }
+}
+
+// Alternate paragraphs stop showing where the paragraph they stand in for starts.
+function dataParagraphStops(article) {
+  const name = article.article_title;
+  const paragraphs = new Map();
+  for (const section of article.sections) {
+    for (const paragraph of section.paragraphs) {
+      if (paragraph.id === undefined) continue;
+      if (paragraphs.has(paragraph.id)) throw new Error(`${name}: more than one paragraph has id ${paragraph.id}`);
+      paragraphs.set(paragraph.id, paragraph);
+    }
+  }
+  const pairs = [];
+  for (const [id, paragraph] of paragraphs) {
+    if (paragraph.original !== undefined) pairs.push([paragraph.original, id]);
+    for (const alternate of paragraph.alternates ?? []) pairs.push([id, alternate]);
+  }
+  const stops = new Map();
+  for (const [originalId, alternateId] of pairs) {
+    if (!paragraphs.has(originalId) || !paragraphs.has(alternateId)) {
+      throw new Error(`${name}: paragraphs ${originalId} and ${alternateId} can't both be found`);
+    }
+    const start = dataSpoilerPoint(paragraphs.get(originalId), `${name}, paragraph ${originalId}`);
+    if (!start) throw new Error(`${name}: paragraph ${originalId} is always visible, so its alternate would never show`);
+    stops.set(alternateId, start);
+  }
+  return stops;
+}
+
+function dataArticleSource(article, titles) {
+  const name = article.article_title;
+  const stops = dataParagraphStops(article);
+  const lines = [];
+  for (const section of article.sections) {
+    if ((section.section_title ?? '_') !== '_') lines.push(`== ${section.section_title} ==`, '');
+    for (const paragraph of section.paragraphs) {
+      const where = `${name}, paragraph ${paragraph.id ?? '(no id)'}`;
+      const start = dataSpoilerPoint(paragraph, where) ?? 'always';
+      const stop = stops.get(paragraph.id) ?? null;
+      checkDataRange(start === 'always' ? null : start, stop, where);
+      if (start !== 'always' || stop) lines.push(`<!-- visibility: ${start} / ${stop ?? 'never'} -->`);
+      const text = paragraph.text.replace(/<a\s+link\s*=\s*(['"])(.*?)\1\s*>(.*?)<\/a>/gs, (_, quote, target, label) => {
+        if (titles.has(target)) return `[[${titles.get(target)}|${label.trim()}]]`;
+        console.warn(`${where}: no article has id "${target}", so "${label.trim()}" will be plain text`);
+        return label.trim();
+      });
+      lines.push(text.replace(/\s+/g, ' ').trim(), '');
+    }
+  }
+  return lines.join('\n').trim() + '\n';
+}
+
+function pagesFromData(articles) {
+  if (!Array.isArray(articles)) throw new Error('data.json should contain a list of articles');
+  const titles = new Map();
+  for (const article of articles) {
+    if (titles.has(article.id)) throw new Error(`more than one article has id "${article.id}"`);
+    titles.set(article.id, cleanTitle(article.article_title));
+  }
+  const starts = new Map(articles.map((article) => [article.id, dataSpoilerPoint(article, article.article_title)]));
+
+  // A spoiler-free article stops showing where its spoiler version starts.
+  const pageStops = new Map();
+  for (const article of articles) {
+    const pairs = [];
+    if (article['spoiler-alternate']) pairs.push([article['spoiler-alternate'], article.id]);
+    if (article['spoiler-free-alternate']) pairs.push([article.id, article['spoiler-free-alternate']]);
+    for (const [spoilerId, freeId] of pairs) {
+      if (!titles.has(spoilerId) || !titles.has(freeId)) throw new Error(`alternate article of "${article.id}" doesn't exist`);
+      if (starts.get(spoilerId)) pageStops.set(freeId, starts.get(spoilerId));
+      else if (article.id === freeId) {
+        console.warn(`${titles.get(spoilerId)} has no article-level spoiler point, so ${titles.get(freeId)} stays visible to every reader`);
+      }
+    }
+  }
+
+  return articles.map((article) => {
+    const start = starts.get(article.id);
+    const stop = pageStops.get(article.id) ?? null;
+    checkDataRange(start, stop, article.article_title);
+    return { title: titles.get(article.id), source: dataArticleSource(article, titles), revision: 0, start_at: start ?? 'always', stop_at: stop };
+  });
+}
+
+async function loadStaticPages() {
+  staticPages ??= fetch('data.json', { cache: 'no-cache' }).then((response) => {
+    if (!response.ok) throw new Error(`data.json: ${response.status}`);
+    return response.json();
+  }).then(pagesFromData).catch((failure) => {
+    staticPages = null; // try again on the next navigation
+    throw failure;
+  });
+  return staticPages;
+}
+
+// Ask the wiki server first; if it isn't there, switch to read-only mode with data.json.
+async function loadPages() {
+  if (!staticSite) {
+    try {
+      return await requestPages();
+    } catch (serverFailure) {
+      if (serverFailure.status && serverFailure.status !== 404 && serverFailure.status !== 405) throw serverFailure;
+    }
+  }
+  const latest = await loadStaticPages();
+  if (!staticSite) {
+    staticSite = true;
+    accountLink.hidden = true;
+    createPage.hidden = true;
+  }
+  return latest;
+}
+
 function cleanTitle(title) {
   return title.replace(/[_\s]+/g, ' ').trim();
 }
@@ -357,6 +503,7 @@ function renderListing(entries, query, editing = false) {
 }
 
 function renderTabs(title, editing) {
+  if (staticSite) return; // no editor in the read-only version
   for (const [label, edit] of [['Read', false], ['Edit', true]]) {
     const tab = link(label, pageHref(title, edit), 'tab');
     if (editing === edit) tab.setAttribute('aria-current', 'page');
@@ -657,7 +804,8 @@ function render() {
 
   if (needsEditor) {
     if (showEditTabs) renderTabs(title, true);
-    pageBody.append(element('p', 'Your account must be an editor to edit articles'));
+    pageBody.append(element('p', staticSite ? 'Editing is only available when the wiki runs on its server.' :
+      'Your account must be an editor to edit articles'));
   } else if (route.type === 'new') {
     renderEditor(route, null, pages);
   } else if (hiddenPage) {
@@ -1077,7 +1225,7 @@ function setupAccount(quiz) {
     showAccount(null);
     status.textContent = 'Couldn’t load account details.';
   }).finally(() => {
-    accountLink.hidden = false;
+    accountLink.hidden = staticSite;
     quiz.setBusy(false);
   });
   return save;
@@ -1366,7 +1514,7 @@ async function refreshPages(focus = false) {
   }
   if (!accountPanel.hidden) render();
   try {
-    const latest = await requestPages();
+    const latest = await loadPages();
     if (request !== pageRequest) return;
     pages = latest;
     havePages = true;
@@ -1375,7 +1523,7 @@ async function refreshPages(focus = false) {
     if (focus) content.focus();
   } catch {
     if (request !== pageRequest) return;
-    notice.textContent = 'Couldn’t load pages. Check that the wiki server is running and try again.';
+    notice.textContent = 'The version that you are viewing has the edit features disabled, as the server is not running';
     notice.hidden = false;
   }
 }
