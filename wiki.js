@@ -283,8 +283,7 @@ function reachedMilestone(milestone) {
   const [id, value] = milestone.split(':');
   const chapter = Number(value);
   const index = books.findIndex((book) => book.id === id);
-  if (index < 0 || !Number.isInteger(chapter) || chapter < 1 || chapter > books[index].chapters ||
-      books.slice(0, index).some((_, previous) => readingAnswers[previous]?.more !== 'Yes')) return false;
+  if (index < 0 || !Number.isInteger(chapter) || chapter < 1 || chapter > books[index].chapters) return false;
   const answer = readingAnswers[index];
   const completed = answer?.status === 'Finished' ? books[index].chapters :
     answer?.status === 'Started' ? answer.chapter ?? 0 : 0;
@@ -875,31 +874,13 @@ function loadQuizAnswers() {
   const saved = readStorage(progressKey, {});
   if (Array.isArray(saved.answers)) return saved.answers;
 
-  // Convert the old chapter fields into the sequence that reaches the last saved book.
+  // Convert legacy chapter fields into book rows.
   const last = books.findLastIndex(({ id }) => Number.isInteger(saved[id]));
-  return books.slice(0, last + 1).map(({ id, chapters }, index) => {
-    const chapter = Math.max(0, Math.min(chapters, saved[id] ?? 0));
+  return books.slice(0, last + 1).map(({ id, chapters }) => {
+    const chapter = Number.isInteger(saved[id]) ? Math.max(0, Math.min(chapters, saved[id])) : 0;
     const status = chapter === chapters ? 'Finished' : chapter > 0 ? 'Started' : 'None';
-    return { status, chapter, more: index < last ? 'Yes' : undefined };
+    return { status, chapter };
   });
-}
-
-function quizChoices(name, question, choices, onAnswer) {
-  const group = element('fieldset', undefined, 'quiz-question');
-  const options = element('div', undefined, 'quiz-options');
-  const inputs = choices.map((choice) => {
-    const label = element('label');
-    const input = element('input', undefined, 'sr-only');
-    input.type = 'radio';
-    input.name = name;
-    input.value = choice;
-    input.addEventListener('change', () => onAnswer(choice));
-    label.append(input, element('span', choice));
-    options.append(label);
-    return input;
-  });
-  group.append(element('legend', question), options);
-  return { group, inputs };
 }
 
 function chapterLabel(book, chapter) {
@@ -936,25 +917,36 @@ function saveGuestProgress(answers) {
 
 function setupProgress(save) {
   const fields = document.querySelector('#progress-fields');
+  const bookChoices = document.querySelector('#quiz-books');
   const collapse = document.querySelector('#collapse-quiz');
   const restart = document.querySelector('#restart-quiz');
   let answers = loadQuizAnswers();
 
   function saveAnswer(index, update) {
+    while (answers.length <= index) answers.push({ status: 'None', chapter: 0 });
     answers[index] = { ...answers[index], ...update };
-    if (update.more === 'No') answers.length = index + 1;
     sync();
     setReadingAnswers(answers);
     save(answers);
   }
 
   const steps = books.map((book, index) => {
-    const section = element('div', undefined, 'quiz-book');
-    const status = quizChoices(book.id + '-status', `How much of ${book.title} have you read?`,
-      ['None', 'Started', 'Finished'], (answer) => saveAnswer(index, { status: answer }));
-
+    const group = element('fieldset', undefined, 'quiz-question');
+    const options = element('div', undefined, 'quiz-options');
+    group.append(element('legend', book.title), options);
+    const inputs = ['None', 'Started', 'Finished'].map((status) => {
+      const label = element('label');
+      const input = element('input', undefined, 'sr-only');
+      input.type = 'radio';
+      input.name = book.id + '-status';
+      input.value = status;
+      input.addEventListener('change', () => saveAnswer(index, { status }));
+      label.append(input, element('span', status));
+      options.append(label);
+      return input;
+    });
     const chapterGroup = element('div', undefined, 'quiz-chapter');
-    const label = element('label', 'What chapter have you finished?');
+    const label = element('label', `What chapter have you finished in ${book.title}?`);
     const slider = element('input');
     const value = element('output');
     slider.type = 'range';
@@ -970,35 +962,20 @@ function setupProgress(save) {
     label.htmlFor = slider.id;
     value.setAttribute('for', slider.id);
     chapterGroup.append(label, slider, value);
-    section.append(status.group, chapterGroup);
-
-    const more = index < books.length - 1 ? quizChoices(book.id + '-more',
-      'Have you read any other LOTR books?', ['Yes', 'No'],
-      (answer) => saveAnswer(index, { more: answer })) : null;
-    if (more) section.append(more.group);
-    fields.append(section);
-    return { section, status, chapterGroup, slider, showChapter, more };
+    group.append(chapterGroup);
+    bookChoices.append(group);
+    return { inputs, chapterGroup, slider, showChapter };
   });
 
   function sync() {
-    let reached = true;
-    let complete = false;
     for (const [index, step] of steps.entries()) {
       const answer = answers[index] ?? {};
-      step.section.hidden = !reached;
       step.chapterGroup.hidden = answer.status !== 'Started';
-      for (const input of step.status.inputs) input.checked = input.value === answer.status;
+      for (const input of step.inputs) input.checked = input.value === (answer.status ?? 'None');
       step.slider.value = answer.chapter ?? 0;
       step.showChapter();
-      if (step.more) {
-        step.more.group.hidden = !answer.status;
-        for (const input of step.more.inputs) input.checked = input.value === answer.more;
-      }
-      if (reached && answer.status && (answer.more === 'No' || !step.more)) complete = true;
-      reached = reached && Boolean(answer.status) && answer.more === 'Yes';
     }
-    collapse.hidden = !complete;
-    restart.hidden = answers.length === 0;
+    restart.hidden = !answers.some(({ status }) => status !== 'None');
   }
 
   collapse.addEventListener('click', () => {
@@ -1010,7 +987,7 @@ function setupProgress(save) {
     sync();
     setReadingAnswers(answers);
     save(answers);
-    steps[0].status.inputs[0].focus();
+    steps[0].inputs[0].focus();
   });
   sync();
   progressPanel.open = matchMedia('(min-width: 781px)').matches;
