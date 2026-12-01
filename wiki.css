@@ -292,24 +292,32 @@ button, summary { cursor: pointer; }
 .reading-progress .quiz-prompt { margin: .85rem 0 .7rem; color: var(--ink); font-weight: 650; }
 .quiz-question { min-inline-size: 0; padding: 0; margin: 0 0 .75rem; border: 0; }
 .quiz-question legend { padding: 0; font-size: .875rem; font-weight: 650; }
-.quiz-options { display: flex; flex-wrap: wrap; gap: .3rem; margin-top: .35rem; }
-.quiz-options label { cursor: pointer; }
-.quiz-options span {
-  display: block;
-  padding: .35rem .55rem;
-  border: 1px solid #a5ac9e;
-  border-radius: 3px;
-  background: var(--paper);
-  font-size: .875rem;
-  line-height: 1.3;
+.quiz-slider-frame {
+  position: relative;
+  display: grid;
+  align-items: center;
+  min-height: 2.4rem;
+  padding-inline: .65rem;
+  cursor: pointer;
 }
-.quiz-options label:hover span { border-color: var(--green); }
-.quiz-options input:checked + span { background: var(--green); color: #fff; border-color: var(--green); }
-.quiz-options input:focus-visible + span { outline: 2px solid #9b651f; outline-offset: 2px; }
-.quiz-chapter { display: grid; gap: .35rem; margin-top: .85rem; }
-.quiz-chapter label { font-size: .875rem; font-weight: 650; }
-.quiz-chapter input { margin: 0; width: 100%; accent-color: var(--green); }
-.quiz-chapter output { font-size: .875rem; color: var(--muted); }
+.quiz-slider { display: block; margin: 0; width: 100%; min-width: 0; accent-color: var(--green); }
+.quiz-slider-end {
+  position: absolute;
+  inset-block-start: 50%;
+  width: 2.4rem;
+  aspect-ratio: 1;
+  transform: translateY(-50%);
+  border: 1px solid transparent;
+  border-radius: 50%;
+  pointer-events: none;
+}
+.quiz-slider-end-start { inset-inline-start: 0; }
+.quiz-slider-end-end { inset-inline-end: 0; }
+.quiz-slider-end[data-hovered] {
+  border-color: #30584455;
+  background: #30584420;
+}
+.quiz-chapter-value { display: block; margin-top: .2rem; text-align: center; font-size: .875rem; color: var(--muted); }
 #collapse-quiz {
   margin-top: .55rem;
   padding: .35rem 0;
@@ -371,7 +379,7 @@ h1 {
 }
 
 .tab { border-bottom: 2px solid transparent; }
-.tab[aria-current='page'] { border-bottom-color: var(--green); color: var(--ink); font-weight: 650; }
+.tab[aria-current='page'], .tab[aria-selected='true'] { border-bottom-color: var(--green); color: var(--ink); font-weight: 650; }
 .tab:hover, .progress-toggle:hover { text-decoration: underline; }
 
 .notice {
@@ -457,7 +465,9 @@ h1 {
 .editor-actions .delete-button { margin-inline-start: auto; }
 
 .editor { display: grid; gap: .7rem; }
-.editor > label { font-weight: 650; }
+.editor-tabs { display: flex; flex-wrap: wrap; gap: .3rem 1.25rem; border-bottom: 1px solid var(--line); }
+.editor-wikitext { display: grid; gap: .55rem; }
+.editor > label, .editor-wikitext > label { font-weight: 650; }
 .field {
   background: #fffefb;
   color: var(--ink);
@@ -481,9 +491,7 @@ h1 {
 .visibility-fields legend { font-weight: 650; padding-inline: .25rem; }
 .visibility-fields label { display: grid; gap: .25rem; min-width: 0; font-size: .875rem; }
 .visibility-fields select { width: 100%; min-width: 0; }
-.paragraph-visibility { padding-block: .25rem; }
-.paragraph-visibility summary { font-weight: 650; }
-.paragraph-rules { display: grid; gap: .7rem; margin-top: .65rem; }
+.paragraph-rules { display: grid; gap: .7rem; }
 .editor-actions { display: flex; flex-wrap: wrap; gap: .55rem; }
 .preview { border: 1px solid var(--line); padding: 1rem; }
 .preview > h2 { margin: 0 0 .75rem; }

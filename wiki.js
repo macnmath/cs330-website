@@ -601,12 +601,11 @@ function renderEditor(route, page, pageEntries) {
     element('code', '# numbered item'), ', and ', element('code', '[[Page title|link text]]'), '.');
   source.setAttribute('aria-describedby', help.id);
 
-  const pageVisibility = visibilityFields('Page visibility', draft, rememberDraft);
-  const paragraphVisibility = element('details', undefined, 'paragraph-visibility');
-  paragraphVisibility.open = true;
-  paragraphVisibility.append(element('summary', 'Paragraph visibility'));
+  const pageVisibility = visibilityFields('Page visibility', draft, () => {
+    rememberDraft();
+    if (activeTab === 1) updatePreview();
+  });
   const paragraphRules = element('div', undefined, 'paragraph-rules');
-  paragraphVisibility.append(paragraphRules);
 
   function rememberDraft() {
     drafts.set(key, { ...draft, ...pageVisibility.values(), title: titleInput?.value ?? draft.title, source: source.value });
@@ -616,7 +615,7 @@ function renderEditor(route, page, pageEntries) {
   function updateParagraphRules() {
     const blocks = wikitextBlocks(source.value.split('\n'));
     paragraphRules.replaceChildren();
-    if (!blocks.length) paragraphRules.append(element('p', 'Add text above to set visibility for a paragraph.', 'syntax-help'));
+    if (!blocks.length) paragraphRules.append(element('p', 'Add wikitext before setting paragraph visibility.', 'syntax-help'));
     blocks.forEach((block, index) => {
       const kind = block.tag === 'p' ? 'Paragraph' : block.tag.startsWith('h') ? 'Heading' : 'List';
       const excerpt = block.text.join(' ');
@@ -637,10 +636,8 @@ function renderEditor(route, page, pageEntries) {
   const actions = element('div', undefined, 'editor-actions');
   const save = element('button', 'Save page', 'button primary');
   save.type = 'submit';
-  const previewButton = element('button', 'Show preview', 'button');
-  previewButton.type = 'button';
   const cancel = link('Cancel', creating ? '#home' : pageHref(route.title), 'button');
-  actions.append(save, previewButton, cancel);
+  actions.append(save, cancel);
   if (page && titleKey(page.title) !== titleKey(mainTitle)) {
     const remove = element('button', 'Delete article', 'button delete-button');
     remove.type = 'button';
@@ -670,10 +667,57 @@ function renderEditor(route, page, pageEntries) {
   const error = element('p', undefined, 'error');
   error.setAttribute('role', 'alert');
   error.hidden = true;
+  const wikitextPanel = element('div', undefined, 'editor-wikitext');
+  wikitextPanel.append(label, help, source);
   const preview = element('section', undefined, 'preview');
-  preview.tabIndex = -1;
-  preview.hidden = true;
-  form.append(pageVisibility.group, label, help, source, paragraphVisibility, actions, error, preview);
+  preview.tabIndex = 0;
+  const tabRow = element('div', undefined, 'editor-tabs');
+  tabRow.setAttribute('role', 'tablist');
+  tabRow.setAttribute('aria-label', 'Article editor');
+  let activeTab = 0;
+  const editorTabs = [
+    ['Wikitext', wikitextPanel], ['Preview', preview], ['Paragraph visibility', paragraphRules],
+  ].map(([name, panel], index) => {
+    const tab = element('button', name, 'tab');
+    tab.type = 'button';
+    tab.id = `editor-tab-${index}`;
+    panel.id = `editor-panel-${index}`;
+    tab.setAttribute('role', 'tab');
+    tab.setAttribute('aria-controls', panel.id);
+    panel.setAttribute('role', 'tabpanel');
+    panel.setAttribute('aria-labelledby', tab.id);
+    tab.addEventListener('click', () => selectTab(index));
+    tabRow.append(tab);
+    return { tab, panel };
+  });
+
+  function selectTab(index) {
+    activeTab = index;
+    for (const [position, { tab, panel }] of editorTabs.entries()) {
+      const selected = position === index;
+      tab.setAttribute('aria-selected', String(selected));
+      tab.tabIndex = selected ? 0 : -1;
+      panel.hidden = !selected;
+    }
+    if (index === 1) updatePreview();
+  }
+
+  tabRow.addEventListener('keydown', (event) => {
+    const last = editorTabs.length - 1;
+    const index = {
+      ArrowLeft: activeTab === 0 ? last : activeTab - 1,
+      ArrowRight: activeTab === last ? 0 : activeTab + 1,
+      Home: 0,
+      End: last,
+    }[event.key];
+    if (index === undefined) return;
+    event.preventDefault();
+    selectTab(index);
+    editorTabs[index].tab.focus();
+  });
+
+  selectTab(0);
+  form.append(pageVisibility.group, tabRow, wikitextPanel, preview, paragraphRules, actions, error);
   pageBody.append(form);
   updateParagraphRules();
 
@@ -682,14 +726,19 @@ function renderEditor(route, page, pageEntries) {
   });
   source.addEventListener('input', updateParagraphRules);
 
-  previewButton.addEventListener('click', () => {
+  function updatePreview() {
     const readingView = visibleAtProgress(pageVisibility.values());
     preview.replaceChildren(element('h2', 'Preview at your reading progress'), readingView
       ? renderWikitext(source.value, pageEntries)
       : element('p', 'This page is hidden at your current reading progress.'));
-    preview.hidden = false;
-    preview.focus();
-  });
+  }
+
+  form.addEventListener('invalid', (event) => {
+    const firstInvalid = Array.from(form.elements).find((field) => field.willValidate && !field.validity.valid);
+    if (event.target !== firstInvalid) return;
+    const tab = editorTabs.findIndex(({ panel }) => panel.contains(firstInvalid));
+    if (tab >= 0 && tab !== activeTab) selectTab(tab);
+  }, true);
 
   cancel.addEventListener('click', () => drafts.delete(key));
 
@@ -700,6 +749,7 @@ function renderEditor(route, page, pageEntries) {
     if (creating && (!title || !source.value.trim())) {
       error.textContent = 'Enter a page title and some wikitext.';
       error.hidden = false;
+      if (title) selectTab(0);
       (!title ? titleInput : source).focus();
       return;
     }
@@ -932,50 +982,69 @@ function setupProgress(save) {
 
   const steps = books.map((book, index) => {
     const group = element('fieldset', undefined, 'quiz-question');
-    const options = element('div', undefined, 'quiz-options');
-    group.append(element('legend', book.title), options);
-    const inputs = ['None', 'Started', 'Finished'].map((status) => {
-      const label = element('label');
-      const input = element('input', undefined, 'sr-only');
-      input.type = 'radio';
-      input.name = book.id + '-status';
-      input.value = status;
-      input.addEventListener('change', () => saveAnswer(index, { status }));
-      label.append(input, element('span', status));
-      options.append(label);
-      return input;
+    const sliderFrame = element('div', undefined, 'quiz-slider-frame');
+    const slider = element('input', undefined, 'quiz-slider');
+    const value = element('output', undefined, 'quiz-chapter-value');
+    const endpoints = [['start', 0], ['end', book.chapters]].map(([side, chapter]) => {
+      const target = element('span', undefined, `quiz-slider-end quiz-slider-end-${side}`);
+      target.setAttribute('aria-hidden', 'true');
+      return { target, chapter };
     });
-    const chapterGroup = element('div', undefined, 'quiz-chapter');
-    const label = element('label', `What chapter have you finished in ${book.title}?`);
-    const slider = element('input');
-    const value = element('output');
     slider.type = 'range';
     slider.id = book.id + '-chapter';
     slider.min = '0';
     slider.max = String(book.chapters);
+    slider.setAttribute('aria-label', `Last chapter finished in ${book.title}`);
+    function statusAtChapter(chapter) {
+      return chapter === 0 ? 'None' : chapter === book.chapters ? 'Finished' : 'Started';
+    }
     function showChapter() {
-      value.value = chapterLabel(book, slider.valueAsNumber);
+      const chapter = slider.valueAsNumber;
+      value.value = chapter === book.chapters ? 'All chapters finished' : chapterLabel(book, chapter);
       slider.setAttribute('aria-valuetext', value.value);
     }
+    function commitChapter(chapter) {
+      saveAnswer(index, { status: statusAtChapter(chapter), chapter });
+    }
+    function endpointAt(event) {
+      return endpoints.find(({ target }) => {
+        const box = target.getBoundingClientRect();
+        const radius = box.width / 2;
+        return Math.hypot(event.clientX - box.left - radius, event.clientY - box.top - radius) <= radius;
+      });
+    }
+    function highlightEndpoint(endpoint) {
+      for (const edge of endpoints) edge.target.toggleAttribute('data-hovered', edge === endpoint);
+    }
     slider.addEventListener('input', showChapter);
-    slider.addEventListener('change', () => saveAnswer(index, { chapter: slider.valueAsNumber }));
-    label.htmlFor = slider.id;
+    slider.addEventListener('change', () => commitChapter(slider.valueAsNumber));
+    sliderFrame.addEventListener('pointermove', (event) => {
+      highlightEndpoint(event.pointerType === 'touch' ? null : endpointAt(event));
+    });
+    sliderFrame.addEventListener('pointerleave', () => highlightEndpoint(null));
+    sliderFrame.addEventListener('click', (event) => {
+      if (event.target === slider) return;
+      const endpoint = endpointAt(event);
+      if (endpoint) {
+        commitChapter(endpoint.chapter);
+        slider.focus();
+      }
+    });
     value.setAttribute('for', slider.id);
-    chapterGroup.append(label, slider, value);
-    group.append(chapterGroup);
+    sliderFrame.append(slider, ...endpoints.map(({ target }) => target));
+    group.append(element('legend', book.title), sliderFrame, value);
     bookChoices.append(group);
-    return { inputs, chapterGroup, slider, showChapter };
+    return { slider, showChapter };
   });
 
   function sync() {
     for (const [index, step] of steps.entries()) {
       const answer = answers[index] ?? {};
-      step.chapterGroup.hidden = answer.status !== 'Started';
-      for (const input of step.inputs) input.checked = input.value === (answer.status ?? 'None');
-      step.slider.value = answer.chapter ?? 0;
+      const status = answer.status ?? 'None';
+      step.slider.value = status === 'Finished' ? books[index].chapters : status === 'Started' ? answer.chapter ?? 0 : 0;
       step.showChapter();
     }
-    restart.hidden = !answers.some(({ status }) => status !== 'None');
+    restart.hidden = steps.every(({ slider }) => slider.valueAsNumber === 0);
   }
 
   collapse.addEventListener('click', () => {
@@ -987,7 +1056,7 @@ function setupProgress(save) {
     sync();
     setReadingAnswers(answers);
     save(answers);
-    steps[0].inputs[0].focus();
+    steps[0].slider.focus();
   });
   sync();
   progressPanel.open = matchMedia('(min-width: 781px)').matches;

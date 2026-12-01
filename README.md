@@ -11,19 +11,19 @@ A wiki for readers of *The Hobbit* and *The Lord of the Rings* who want to look 
 
 From the project folder, run `python3 server.py`, then open [the local wiki](http://127.0.0.1:8000). The server uses Python’s standard library and accepts connections from this computer.
 
-Sign in, select your username in the top bar, and turn on **Editor**. Then select **Create page** to start an article or **Edit** to edit the page you’re reading. The editor supports headings (`== Heading ==`), bold (`'''bold'''`), italics (`''italic''`), bullet and numbered lists (`* item` and `# item`), and internal links (`[[Page title|link text]]`). **Show preview** renders your changes before saving.
+Sign in, select your username in the top bar, and turn on **Editor**. Then select **Create page** to start an article or **Edit** to edit the page you’re reading. The **Wikitext** tab supports headings (`== Heading ==`), bold (`'''bold'''`), italics (`''italic''`), bullet and numbered lists (`* item` and `# item`), and internal links (`[[Page title|link text]]`). The **Preview** tab renders your changes before saving.
 
 Editors can select **Delete article** on an existing article’s **Edit** page. The Main page is permanent and can be edited. Select **Delete account** on your account page and enter your current password to remove your account and saved reading progress. Account deletion leaves wiki articles in place. Both actions require confirmation.
 
 Saved pages live in the server’s `wiki.sqlite3` database and survive closing the browser or restarting the server. If you saved pages in the earlier version, open the wiki on the same browser and URL. Use **Import browser edits** when it appears to copy those pages into the database. The import skips titles already in the database.
 
-The reading quiz shows **None**, **Started**, and **Finished** buttons for each book, with **None** selected by default. Each book marked **Started** gets its own chapter slider. Use **Log in** to the right of search to open the sign-in page. You can also create an account there. The session cookie keeps you signed in for 30 days or until you log out. The browser stores guest answers in a cookie. When you sign in to an account that has never saved quiz progress, the wiki imports those answers and clears the guest copy after saving. **Restart quiz** resets all books to **None**.
+The reading quiz has a chapter slider for each book. The left endpoint means no chapters are finished, and the right endpoint marks the book finished. Use **Log in** to the right of search to open the sign-in page. You can also create an account there. The session cookie keeps you signed in for 30 days or until you log out. The browser stores guest answers in a cookie. When you sign in to an account that has never saved quiz progress, the wiki imports those answers and clears the guest copy after saving. **Restart quiz** resets all sliders to zero.
 
 ### Set reading visibility
 
 In **Edit**, set **Start showing at** for the page and optionally **Stop showing at**. A page appears when the reader finishes its start chapter and disappears when they finish its stop chapter. **Before any reading** lets the page appear for everyone. Milestones use progress from the selected book, so skipping a book in the quiz leaves its chapter milestones unmet.
 
-Use **Paragraph visibility** below the editor to apply the same rules to individual paragraphs, headings, and lists within the page. Leave a blank line between paragraphs to give them separate rules. The editor puts visibility rules in wikitext comments immediately above the corresponding content. **Show preview** uses your current quiz answers. To edit a page outside your reading progress, open **All pages** and select **Edit all pages**.
+Use the **Paragraph visibility** tab to apply the same rules to individual paragraphs, headings, and lists within the page. **Page visibility** stays visible above the tabs. Leave a blank line between paragraphs to give them separate rules. The editor puts visibility rules in wikitext comments immediately above the corresponding content. **Preview** uses your current quiz answers. To edit a page outside your reading progress, open **All pages** and select **Edit all pages**.
 
 Readers can use **Show me everything** below the quiz to reveal all articles and paragraphs after confirming the spoiler warning. **Show me everything on this page** reveals paragraphs in that article only. **Show all pages** reveals hidden titles in the **All pages** directory. Turn off the switch or select **Restore spoiler filters** to reinstate the filters. These overrides reset when you reload the wiki.
 
@@ -43,7 +43,7 @@ Select **Don’t warn me again** and then **Proceed anyway** to skip future spoi
 ### 2. Build the wiki shell and progress quiz
 
 - Put search at the top, the collapsible reading quiz on the left, and the article on the right.
-- The quiz asks about *The Hobbit* and the three *Lord of the Rings* volumes together. Each book starts at **None**, and **Started** reveals a chapter slider for that book.
+- The quiz asks about *The Hobbit* and the three *Lord of the Rings* volumes together. Each chapter slider starts at zero.
 - Treat unanswered questions as zero completed chapters. Let readers browse immediately and show a small notice that answering the quiz unlocks more details. Save answers locally, update the current article and search results immediately, and reapply filters when progress moves backward.
 
 ### 3. Apply spoiler rules to articles and links
