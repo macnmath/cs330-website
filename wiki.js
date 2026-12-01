@@ -50,7 +50,7 @@ let savedMessage = '';
 let pages = [];
 let pageRequest = 0;
 let loginHeading = 'Log in';
-let readingAnswers = [];
+let readingAnswers = [];requestJson
 let havePages = false;
 let canEdit = false;
 let browserImportButton;
@@ -1560,6 +1560,7 @@ async function refreshPages(focus = false) {
   }
   if (!accountPanel.hidden) render();
   try {
+
     const latest = await loadPages();
     if (request !== pageRequest) return;
     pages = latest;
