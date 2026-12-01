@@ -261,5 +261,164 @@
                 ]
             }
         ]
+    },
+    {
+        "article_title": "Gandalf",
+        "id": "gandalf",
+        "sections": [
+            {
+                "section_title": "_",
+                "paragraphs": [
+                    {
+                        "text": "Gandalf the Grey is a wandering wizard and a maker of fireworks. He joined Thorin Oakenshield and his company to reclaim the Lonely Mountain from Smaug.",
+                        "spoiled": [ {"book": "hobbit", "chapter": 1}, {"book": "fellowship", "chapter": 1} ],
+                        "id": 1
+                    },
+                    {
+                        "text": "Gandalf the Grey is a wandering wizard and a maker of fireworks. He joined Thorin Oakenshield and his company to reclaim the Lonely Mountain from Smaug and helped form the Fellowship of the Ring to destroy the One Ring.",
+                        "spoiled": [ {"book": "fellowship", "chapter": 1}, {"book": "two-towers", "chapter": 5} ],
+                        "id": 2
+                    },
+                    {
+                        "text": "Gandalf the White, formerly Gandalf the Grey, is a wandering wizard and a maker of fireworks. He is an important figure who has been guiding the people of Middle-Earth against Sauron. He joined Thorin Oakenshield and his company to reclaim the Lonely Mountain from Smaug and helped form the Fellowship of the Ring to destroy the One Ring.",
+                        "spoiled": [ {"book": "two-towers", "chapter": 5} ],
+                        "id": 3
+                    }
+                ]
+            },
+            {
+                "section_title": "Biography",
+                "spoiler_type": "linear",
+                "paragraphs": [
+                    {
+                        "text": "Gandalf meets with Bilbo. He arranges for a tea party, to which he invites the thirteen dwarves, and thus arranges the company to reclaim the Lonely Mountains. Gandalf contributes the map and key to Erebor to assist the quest.",
+                        "book_spoiled": "hobbit",
+                        "chapter_spoils": 1,
+                        "id": 1
+                    },
+                    {
+                        "text": "On this quest Gandalf saves the party from three trolls and acquires the sword, Glamdring, from their treasure hoard.",
+                        "book_spoiled": "hobbit",
+                        "chapter_spoils": 2,
+                        "id": 2
+                    },
+                    {
+                        "text": "Elrond informs them that the sword was made in Gondolin, a city long ago destroyed, where Elrond's father lived as a child.",
+                        "book_spoiled": "hobbit",
+                        "chapter_spoils": 3,
+                        "id": 3
+                    },
+                    {
+                        "text": "After escaping from the Misty Mountains pursued by goblins and wargs, the party is carried to safety by the Great Eagles.",
+                        "book_spoiled": "hobbit",
+                        "chapter_spoils": 7,
+                        "id": 4
+                    },
+                    {
+                        "text": "Gandalf then persuades Beorn to house and provision the company for the trip through Mirkwood. Gandalf leaves the company before they enter Mirkwood, saying that he had pressing business to attend to.",
+                        "book_spoiled": "hobbit",
+                        "chapter_spoils": 7,
+                        "id": 5
+                    },
+                    {
+                        "text": "He turns up again before the walls of Erebor disguised as an old man, revealing himself when it seems the Men of Esgaroth and the Mirkwood Elves will fight Thorin and the dwarves over Smaug's treasure. The Battle of Five Armies ensues when hosts of goblins and wargs attack all three parties.",
+                        "book_spoiled": "hobbit",
+                        "chapter_spoils": 17,
+                        "id": 6
+                    },
+                    {
+                        "text": "After the battle, Gandalf accompanies Bilbo back to the Shire, revealing at Rivendell what his pressing business had been: Gandalf had once again urged the council to evict Sauron, since quite evidently Sauron did not require the One Ring to continue to attract evil to Mirkwood.",
+                        "book_spoiled": "hobbit",
+                        "chapter_spoils": 19,
+                        "id": 7
+                    },
+                    {
+                        "text": "Gandalf spends years searching for information on Sauron and Bilbo's ring. During this period, he befriends Aragorn and becomes suspicious of Saruman. He spends much time in the Shire, keeping in touch with Bilbo and befriending Frodo Baggins.",
+                        "book_spoiled": "fellowship",
+                        "chapter_spoils": 1,
+                        "id": 8
+                    },
+                    {
+                        "text": "Gandalf returns to the Shire for Bilbo's 111st birthday and talks about giving the ring to Frodo as planned. He makes Bilbo, who thinks Gandalf came to steal the ring, come to his senses. Bilbo admits the ring has been troubling him and leaves for Rivendell.",
+                        "book_spoiled": "fellowship",
+                        "chapter_spoils": 1,
+                        "id": 9
+                    },
+                    {
+                        "text": "Over the next 17 years, Gandalf travels to understand the ring. He and Aragorn capture Gollum. They realize Sauron had imprisoned Gollum in his fortress of Barad-dûr and tortured him of what he knew of the Ring.",
+                        "book_spoiled": "fellowship",
+                        "chapter_spoils": 2,
+                        "id": 10
+                    },
+                    {
+                        "text": "Returning to the Shire, Gandalf confirms that Bilbo's ring is the One Ring. He tells Frodo the history of the ring, and urges him to take it to Rivendell, warning of grave danger if he stays in the Shire. Gandalf says he will attempt to return for Frodo's 50th birthday party, to accompany him on the road; and that meanwhile Frodo should arrange to leave quietly.",
+                        "book_spoiled": "fellowship",
+                        "chapter_spoils": 2,
+                        "id": 11
+                    },
+                    {
+                        "text": "Outside the Shire, Gandalf communicates with the wizard Radagast the Brown, who brings the news that the Nazgûl have come. Gandalf leaves a letter to Frodo urging him to leave to Barliman Butterbur at the Prancing Pony. At Isengard, Gandalf refuses Saruman's suggestion to take the ring. He is rescued by Gwaihir the Eagle who was called by Radagast.",
+                        "book_spoiled": "fellowship",
+                        "chapter_spoils": 3,
+                        "id": 12
+                    },
+                    {
+                        "text": "In Rohan, Gandalf appeals to King Théoden and gains a horse. Gandalf makes his way to the Shire and Rivendell, learning the hobbits are with Aragorn. He faces the Nazgûl at Weathertop, drawing four of them northwards. Gandalf reaches Rivendell just before Frodo.",
+                        "book_spoiled": "fellowship",
+                        "chapter_spoils": 12,
+                        "id": 13
+                    },
+                    {
+                        "text": "At Rivendell, Gandalf helps Elrond drive off the Nazgûl. At the Council of Elrond, he reveals that Saruman has betrayed them and is in league with Sauron. Gandalf forms the fellowship of the ring with Frodo as the ring-bearer.",
+                        "book_spoiled": "fellowship",
+                        "chapter_spoils": 14,
+                        "id": 14
+                    },
+                    {
+                        "text": "Gandalf and Aragorn lead the Hobbits and their companions through the Mines of Moria. There, they discover that the dwarf colony established by Balin has been annihilated by orcs. The Company fights their way out. At the Bridge of Khazad-dûm, they encounter \"Durin's Bane,\" a fearsome Balrog. Gandalf faces the Balrog to allow the others to escape. They both fall into Moria's underworld, where they fight for ten days. Both the Balrog and Gandalf die.",
+                        "book_spoiled": "fellowship",
+                        "chapter_spoils": 17,
+                        "id": 15
+                    },
+                    {
+                        "text": "He is sent back as Gandalf the White and returns to life on the mountain top. Gwaihir carries him to Lothlórien, where he is healed and re-clothed in white by Galadriel. He travels to Fangorn Forest, where he encounters Aragorn, Gimli, and Legolas. They mistake him for Saruman; he stops their attacks and reveals himself.",
+                        "book_spoiled": "two-towers",
+                        "chapter_spoils": 5,
+                        "id": 16
+                    },
+                    {
+                        "text": "They travel to Rohan, where Gandalf frees Théoden from Saruman spy Wormtongue's influence and calls him to battle. They defeat Saruman's army in the battle of Helm's Deep. Gandalf and the King ride to a destroyed Isengard where he expels Saruman from the order of wizards. After leaving Isengard, Pippin takes the palantír from a sleeping Gandalf and sees Sauron. Gandalf gives the palantír to Aragorn and takes the chastened Pippin with him to Minas Tirith to keep him out of further trouble.",
+                        "book_spoiled": "two-towers",
+                        "chapter_spoils": 11,
+                        "id": 17
+                    },
+                    {
+                        "text": "Gandalf arrives in time to help arrange the defences of Minas Tirith and confront the Lord of the Nazgûl. The Nazgûl withdraw when the Rohirrim arrive. Gandalf is about to pursue, but is stopped by Pippin, who requests his intervention to save Faramir.",
+                        "book_spoiled": "return-of-the-king",
+                        "chapter_spoils": 4,
+                        "id": 18
+                    },
+                    {
+                        "text": "After the battle, Gandalf counsels an attack against Sauron's forces at the Black Gate, to distract Sauron's attention from Frodo and Sam on their quest to destroy the ring. Gandalf and Aragorn lead an army to the Black Gate. The forces of the West face the full might of Sauron's armies, until the ring is destroyed in Mount Doom. Gandalf leads the Eagles to rescue Frodo and Sam from the erupting mountain.",
+                        "book_spoiled": "return-of-the-king",
+                        "chapter_spoils": 10,
+                        "id": 19
+                    },
+                    {
+                        "text": "After the war, Gandalf crowns Aragorn as King Elessar and helps him find a sapling of the White Tree of Gondor. He accompanies the Hobbits back to the borders of the Shire, before leaving to visit Tom Bombadil.",
+                        "book_spoiled": "return-of-the-king",
+                        "chapter_spoils": 15,
+                        "id": 20
+                    },
+                    {
+                        "text": "Two years later, Gandalf departs Middle-earth forever. He boards the Ringbearers' ship in the Grey Havens and sets sail to return across the sea to the Undying Lands; with him are his horse Shadowfax and his friends Frodo, Bilbo, Galadriel, and Elrond.",
+                        "book_spoiled": "return-of-the-king",
+                        "chapter_spoils": 19,
+                        "id": 21
+                    }
+                ]
+            }
+        ]
     }
+
 ]
