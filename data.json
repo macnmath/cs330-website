@@ -7,7 +7,7 @@
                 "section_title": "_",
                 "paragraphs": [
                     {
-                        "text": "Bilbo Baggins is a Hobbit that lives in the Shire in the Third Age. Bilbo was the protagonist of The Hobbit (novel), and is a minor character in The Fellowship of the Ring and the Return of the King. Bilbo is the uncle of Frodo Baggins"
+                        "text": "Bilbo Baggins is a Hobbit that lives in the Shire in the Third Age. Bilbo was the protagonist of The Hobbit (novel), and is a minor character in The Fellowship of the Ring and the Return of the King. Bilbo is the uncle of [[Frodo Baggins]]"
                     },
                     {
                         "text": "Bilbo is the author of the in-universe book There and Back Again"
@@ -23,13 +23,13 @@
                         "id": 1
                     },
                     {
-                        "text": "In 2941, Bilbo was visited by his friend, Gandalf  whom he had not seen for quite some time, outside his home at Bag End. Gandalf offered Bilbo the chance to go on an adventure, but Bilbo flatly refused. He says 'good morning' and then goes inside",
+                        "text": "In 2941, Bilbo was visited by his friend, [[Gandalf]]  whom he had not seen for quite some time, outside his home at Bag End. Gandalf offered Bilbo the chance to go on an adventure, but Bilbo flatly refused. He says 'good morning' and then goes inside",
                         "book_spoiled": "hobbit",
                         "chapter_spoils": 1,
                         "id": 2
                     },
                     {
-                        "text": "Undeterred, Gandalf continued in his plan, sending thirteen Dwarves, led by Thorin II, to Bag End the very day. These Dwarves, needing an additional member for their company, initially came by pairs, and lastly with Gandalf, who had himself selected Bilbo as the best person for the Dwarves' job. The Dwarves explained to Bilbo their background and purpose; that they were among the Dwarves of Erebor who had been forced from Erebor when the dragon Smaug attacked and taken up residence there. They now had determined to reclaim the mountain and needed a 'burglar' to help them in situations requiring stealth. Bilbo reluctantly agreed to go",
+                        "text": "Undeterred, Gandalf continued in his plan, sending thirteen Dwarves, led by [[Thorin]] II, to Bag End the very day. These Dwarves, needing an additional member for their company, initially came by pairs, and lastly with Gandalf, who had himself selected Bilbo as the best person for the Dwarves' job. The Dwarves explained to Bilbo their background and purpose; that they were among the Dwarves of Erebor who had been forced from Erebor when the dragon [[Smaug]] attacked and taken up residence there. They now had determined to reclaim the mountain and needed a 'burglar' to help them in situations requiring stealth. Bilbo reluctantly agreed to go",
                         "book_spoiled": "hobbit",
                         "chapter_spoils": 1,
                         "id": 3
@@ -53,10 +53,21 @@
                         "id": 6
                     },
                     {
-                        "text": "Bilbo finds himself alone in the middle of a cave. He stumbles upon the <a link='one-ring'>One Ring</a>, forged by Sauron, and picks it up, although he does not know that yet. He then encounters Gollum, who had been in possession of the Ring for over five hundred years. The two challenged each other to a Riddle-game with the condition that Gollum would show the way out if Bilbo won. However, Gollum was not satisfied with Bilbo's final riddle, and while mourning his loss, found that his Ring was gone. Gollum then realized the answer to Bilbo's riddle, 'What have I got in my pocket?' and paddled back on his boat towards Bilbo, who he then accused of stealing his precious, but Bilbo had vanished.",
-                        "spoiled": [ {"book": "hobbit", "chapter": 5}, {"book": "fellowship", "chapter": 2}],
+                        "text": "Bilbo finds himself alone in the middle of a cave. He stumbles upon the <a link='one-ring'>One Ring</a>, forged by [[Sauron]], and picks it up, although he does not know that yet. He then encounters [[Gollum]], who had been in possession of the Ring for over five hundred years. The two challenged each other to a Riddle-game with the condition that Gollum would show the way out if Bilbo won. However, Gollum was not satisfied with Bilbo's final riddle, and while mourning his loss, found that his Ring was gone. Gollum then realized the answer to Bilbo's riddle, 'What have I got in my pocket?' and paddled back on his boat towards Bilbo, who he then accused of stealing his precious, but Bilbo had vanished.",
+                        "spoiled": [
+                            {
+                                "book": "hobbit",
+                                "chapter": 5
+                            },
+                            {
+                                "book": "fellowship",
+                                "chapter": 2
+                            }
+                        ],
                         "id": 7,
-                        "alternates": [8]
+                        "alternates": [
+                            8
+                        ]
                     },
                     {
                         "is_alternate": "yes",
@@ -79,7 +90,7 @@
                 "section_title": "_",
                 "paragraphs": [
                     {
-                        "text": "Bilbo's Ring is a magical small gold ring. The ring was found by Bilbo in the Misty Mountains in Chapter 5 of the Hobbit.",
+                        "text": "[[Bilbo]]'s Ring is a magical small gold ring. The ring was found by Bilbo in the Misty Mountains in Chapter 5 of the Hobbit.",
                         "id": 1
                     },
                     {
@@ -102,7 +113,7 @@
                 "section_title": "History",
                 "paragraphs": [
                     {
-                        "text": "When <a link='bilbo'>Bilbo</a> is separated from Thorin in the Misty Mountains, Bilbo stumbles upon the ring, picks it up and puts it in his pocket. This ring actually belongs to Gollum, though Bilbo does not realize this yet.",
+                        "text": "When <a link='bilbo'>Bilbo</a> is separated from [[Thorin]] in the Misty Mountains, Bilbo stumbles upon the ring, picks it up and puts it in his pocket. This ring actually belongs to [[Gollum]], though Bilbo does not realize this yet.",
                         "book_spoiled": "hobbit",
                         "chapter_spoils": 5,
                         "id": 3
@@ -120,19 +131,19 @@
                         "id": 5
                     },
                     {
-                         "text": "Bilbo uses the ring again to avoid capture by the Elves as they escape Mirkwood. He uses the invisibility to follow the elves to the cave palace of the Elvenking. Bilbo passes messages between Thorin and the rest of the dwarves, and uses the information gained to divise a plan to escape the palace, which is successful.",
+                        "text": "Bilbo uses the ring again to avoid capture by the Elves as they escape Mirkwood. He uses the invisibility to follow the elves to the cave palace of the Elvenking. Bilbo passes messages between Thorin and the rest of the dwarves, and uses the information gained to divise a plan to escape the palace, which is successful.",
                         "book_spoiled": "hobbit",
                         "chapter_spoils": 9,
                         "id": 6
                     },
                     {
-                        "text": "When Bilbo is asked to steal the Arkenstone from the dragon Smaug, Bilbo uses the ring's invisibility to attempt to sneak past Smaug. Although Smaug cannot see Bilbo, Smaug can smell him, thus complicating his plans. Despite this, Bilbo is able to escape",
+                        "text": "When Bilbo is asked to steal the Arkenstone from the dragon [[Smaug]], Bilbo uses the ring's invisibility to attempt to sneak past Smaug. Although Smaug cannot see Bilbo, Smaug can smell him, thus complicating his plans. Despite this, Bilbo is able to escape",
                         "book_spoiled": "hobbit",
                         "chapter_spoils": 12,
                         "id": 7
                     },
                     {
-                         "text": "Bilbo uses the ring again after the dwarves take the mountain, where he uses the invisibility to sneak past the dwarves, take the Arkenstone, and smuggle it out to give to the elves for negotiation. Bilbo also uses the ring to avoid combat in the Battle of Five Armies.",
+                        "text": "Bilbo uses the ring again after the dwarves take the mountain, where he uses the invisibility to sneak past the dwarves, take the Arkenstone, and smuggle it out to give to the elves for negotiation. Bilbo also uses the ring to avoid combat in the Battle of Five Armies.",
                         "book_spoiled": "hobbit",
                         "chapter_spoils": 17,
                         "id": 8
@@ -164,7 +175,7 @@
                 "section_title": "_",
                 "paragraphs": [
                     {
-                        "text": "The One Ring, also known as Isildur's Bane and the Ring of Power, was among the most powerful artifacts ever created in Middle-earth. It was crafted by the Dark Lord Sauron in the fire of Orodruin (usually known as Mount Doom), about halfway into the Second Age. Sauron's intent was to enhance his own power and exercise control over the other Rings of Power to subjugate the elves and the other races."
+                        "text": "The One Ring, also known as Isildur's Bane and the Ring of Power, was among the most powerful artifacts ever created in Middle-earth. It was crafted by the [[Dark Lord]] Sauron in the fire of Orodruin (usually known as Mount Doom), about halfway into the Second Age. Sauron's intent was to enhance his own power and exercise control over the other Rings of Power to subjugate the elves and the other races."
                     }
                 ]
             },
@@ -184,11 +195,13 @@
                         "id": 2
                     },
                     {
-                        "text": "Thousands of years later, two hobbits, Smeagol and Deagol, found the One Ring while fishing in a river. Smeagol strangled Deagol to obtain the ring. Sméagol, after being exiled from his home, sought shelter deep beneath the Misty Mountains. Sméagol was given extended life and changed by the Ring's influence such that over four and a half centuries, he transformed into the creature known as Gollum, who treasured the ring deeply.",
+                        "text": "Thousands of years later, two hobbits, [[Smeagol]] and Deagol, found the One Ring while fishing in a river. Smeagol strangled Deagol to obtain the ring. Sméagol, after being exiled from his home, sought shelter deep beneath the Misty Mountains. Sméagol was given extended life and changed by the Ring's influence such that over four and a half centuries, he transformed into the creature known as Gollum, who treasured the ring deeply.",
                         "book_spoiled": "two-towers",
                         "chapter_spoils": 13,
                         "id": 3,
-                        "alternates": [4]
+                        "alternates": [
+                            4
+                        ]
                     },
                     {
                         "is_alternate": "yes",
@@ -199,7 +212,7 @@
                         "id": 4
                     },
                     {
-                        "text": "When <a link='bilbo'>Bilbo</a> is separated from Thorin in the Misty Mountains, Bilbo stumbles upon the One Ring, without knowing the history behind it or what power it holds. Bilbo picks it up and puts it in his pocket.",
+                        "text": "When <a link='bilbo'>Bilbo</a> is separated from [[Thorin]] in the Misty Mountains, [[Bilbo]] stumbles upon the One Ring, without knowing the history behind it or what power it holds. Bilbo picks it up and puts it in his pocket.",
                         "book_spoiled": "hobbit",
                         "chapter_spoils": 5,
                         "id": 5
@@ -217,19 +230,19 @@
                         "id": 7
                     },
                     {
-                         "text": "Bilbo uses the ring again to avoid capture by the Elves as they escape Mirkwood. He uses the invisibility to follow the elves to the cave palace of the Elvenking. Bilbo passes messages between Thorin and the rest of the dwarves, and uses the information gained to divise a plan to escape the palace, which is successful.",
+                        "text": "Bilbo uses the ring again to avoid capture by the Elves as they escape Mirkwood. He uses the invisibility to follow the elves to the cave palace of the Elvenking. Bilbo passes messages between Thorin and the rest of the dwarves, and uses the information gained to divise a plan to escape the palace, which is successful.",
                         "book_spoiled": "hobbit",
                         "chapter_spoils": 9,
                         "id": 8
                     },
                     {
-                        "text": "When Bilbo is asked to steal the Arkenstone from the dragon Smaug, Bilbo uses the ring's invisibility to attempt to sneak past Smaug. Although Smaug cannot see Bilbo, Smaug can smell him, thus complicating his plans. Despite this, Bilbo is able to escape",
+                        "text": "When Bilbo is asked to steal the Arkenstone from the dragon [[Smaug]], Bilbo uses the ring's invisibility to attempt to sneak past Smaug. Although Smaug cannot see Bilbo, Smaug can smell him, thus complicating his plans. Despite this, Bilbo is able to escape",
                         "book_spoiled": "hobbit",
                         "chapter_spoils": 12,
                         "id": 9
                     },
                     {
-                         "text": "Bilbo uses the ring again after the dwarves take the mountain, where he uses the invisibility to sneak past the dwarves, take the Arkenstone, and smuggle it out to give to the elves for negotiation. Bilbo also uses the ring to avoid combat in the Battle of Five Armies.",
+                        "text": "Bilbo uses the ring again after the dwarves take the mountain, where he uses the invisibility to sneak past the dwarves, take the Arkenstone, and smuggle it out to give to the elves for negotiation. Bilbo also uses the ring to avoid combat in the Battle of Five Armies.",
                         "book_spoiled": "hobbit",
                         "chapter_spoils": 17,
                         "id": 10
@@ -241,7 +254,7 @@
                         "id": 11
                     },
                     {
-                        "text": "At Bilbo's 111st birthday, Bilbo announces he is leaving The Shire for Rivendell. During the announcement, he uses the ring to disappear as a magic trick. Gandalf confronts him afterwards, and asks for Bilbo to give the ring to Frodo.  became extremely reluctant to pass the Ring to his nephew, and his obstinacy over the issue led Gandalf to confront him directly about the Ring. At this point, though Gandalf did not yet know exactly what the Ring was, he could tell that it was both evil and gaining a great deal of influence over his old friend. As such, he advised Bilbo in the strongest terms to give the Ring to Frodo. However, Bilbo became uncharacteristically angry with Gandalf, and argued intensely with him over the matter. After a very stern warning from Gandalf, Bilbo realized that the wizard was right about the Ring's negative impact on his well-being. With Gandalf's aid and advice, Bilbo managed to give up the Ring willingly. He then departed from The Shire, and Frodo came into possession of the Ring.",
+                        "text": "At Bilbo's 111st birthday, Bilbo announces he is leaving The Shire for Rivendell. During the announcement, he uses the ring to disappear as a magic trick. [[Gandalf]] confronts him afterwards, and asks for Bilbo to give the ring to [[Frodo]].  became extremely reluctant to pass the Ring to his nephew, and his obstinacy over the issue led Gandalf to confront him directly about the Ring. At this point, though Gandalf did not yet know exactly what the Ring was, he could tell that it was both evil and gaining a great deal of influence over his old friend. As such, he advised Bilbo in the strongest terms to give the Ring to Frodo. However, Bilbo became uncharacteristically angry with Gandalf, and argued intensely with him over the matter. After a very stern warning from Gandalf, Bilbo realized that the wizard was right about the Ring's negative impact on his well-being. With Gandalf's aid and advice, Bilbo managed to give up the Ring willingly. He then departed from The Shire, and Frodo came into possession of the Ring.",
                         "book_spoiled": "fellowship",
                         "chapter_spoils": 2,
                         "id": 12
@@ -257,6 +270,636 @@
                         "book_spoiled": "fellowship",
                         "chapter_spoils": 2,
                         "id": 14
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "article_title": "Gandalf",
+        "id": "gandalf",
+        "sections": [
+            {
+                "section_title": "_",
+                "paragraphs": [
+                    {
+                        "text": "Gandalf is a wizard who travels throughout Middle-earth, helping oppose the growing power of darkness. He is one of the central figures in The Hobbit and The Lord of the Rings, and is known for his wisdom, courage, and ability to inspire others."
+                    }
+                ]
+            },
+            {
+                "section_title": "Biography",
+                "paragraphs": [
+                    {
+                        "text": "Gandalf visits [[Bilbo Baggins]] at Bag End and persuades him to join [[Thorin Oakenshield]]'s company on its quest to reclaim the Lonely Mountain. Gandalf believes Bilbo has qualities that may prove useful to the Dwarves.",
+                        "id": 1,
+                        "book_spoiled": "hobbit",
+                        "chapter_spoils": 1
+                    },
+                    {
+                        "text": "During the journey, Gandalf repeatedly helps the company out of danger, including their encounter with the trolls and their escape from the Goblins beneath the Misty Mountains. He later leaves the company to attend to other urgent matters.",
+                        "id": 2,
+                        "book_spoiled": "hobbit",
+                        "chapter_spoils": 2
+                    },
+                    {
+                        "text": "Gandalf returns before the Battle of the Five Armies. He helps oppose the forces threatening the region and survives the battle.",
+                        "id": 3,
+                        "book_spoiled": "hobbit",
+                        "chapter_spoils": 17
+                    },
+                    {
+                        "text": "Years later, Gandalf becomes concerned about the Ring Bilbo possesses. He investigates its history, discovers evidence connecting it to [[Sauron]], and returns to the Shire to explain the danger to [[Frodo]].",
+                        "id": 4,
+                        "book_spoiled": "fellowship",
+                        "chapter_spoils": 2
+                    },
+                    {
+                        "text": "Gandalf joins the Fellowship of the Ring. In the Mines of Moria, he confronts the Balrog on the Bridge of Khazad-dûm, allowing the others to escape. He falls with the creature into the depths.",
+                        "id": 5,
+                        "book_spoiled": "fellowship",
+                        "chapter_spoils": 5
+                    },
+                    {
+                        "text": "Gandalf returns as Gandalf the White, having been sent back with greater authority to continue opposing Sauron. He helps unite the peoples resisting Mordor and guides the struggle against Saruman.",
+                        "id": 6,
+                        "book_spoiled": "two-towers",
+                        "chapter_spoils": 5
+                    }
+                ]
+            },
+            {
+                "section_title": "Personality and Abilities",
+                "paragraphs": [
+                    {
+                        "text": "Gandalf is perceptive and patient, often recognizing potential in people whom others underestimate. He prefers to encourage others to make their own choices rather than simply command them."
+                    },
+                    {
+                        "text": "Gandalf is skilled in magic and ancient lore, and carries a staff and the sword Glamdring. He often uses wisdom and encouragement as much as force."
+                    }
+                ]
+            },
+            {
+                "section_title": "Relationships",
+                "paragraphs": [
+                    {
+                        "text": "Gandalf is a trusted friend and guide to Bilbo and Frodo Baggins. He also works closely with [[Aragorn]], Elrond, Galadriel, and other leaders opposing Sauron."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "article_title": "Thorin Oakenshield",
+        "id": "thorin",
+        "sections": [
+            {
+                "section_title": "_",
+                "paragraphs": [
+                    {
+                        "text": "Thorin Oakenshield is a Dwarf prince and the leader of the company that travels to the Lonely Mountain in The Hobbit. He seeks to reclaim Erebor, the ancestral home of his people, from the dragon [[Smaug]]."
+                    }
+                ]
+            },
+            {
+                "section_title": "Biography",
+                "paragraphs": [
+                    {
+                        "text": "Thorin is descended from the royal line of the Dwarves of Erebor. His people were driven from the Lonely Mountain when Smaug attacked and took possession of its treasure.",
+                        "id": 1,
+                        "book_spoiled": "hobbit",
+                        "chapter_spoils": 1
+                    },
+                    {
+                        "text": "Thorin gathers a company of Dwarves and recruits [[Bilbo Baggins]] as their burglar, with [[Gandalf]]'s assistance. Their goal is to enter the Lonely Mountain and reclaim their home and treasure.",
+                        "id": 2,
+                        "book_spoiled": "hobbit",
+                        "chapter_spoils": 1
+                    },
+                    {
+                        "text": "After the company reaches the Lonely Mountain, Thorin reclaims his position and becomes increasingly protective of the treasure. His desire for the Arkenstone intensifies the conflict with the Elves and the Men of Lake-town.",
+                        "id": 3,
+                        "book_spoiled": "hobbit",
+                        "chapter_spoils": 15
+                    },
+                    {
+                        "text": "Thorin eventually recognizes the destructive influence of his greed and reconciles with Bilbo. He fights in the Battle of the Five Armies and is mortally wounded.",
+                        "id": 4,
+                        "book_spoiled": "hobbit",
+                        "chapter_spoils": 18
+                    }
+                ]
+            },
+            {
+                "section_title": "Personality",
+                "paragraphs": [
+                    {
+                        "text": "Thorin is proud, determined, and deeply attached to the heritage of his people. His courage and leadership are important to the quest, but his pride and possessiveness can also put his companions at risk."
+                    }
+                ]
+            },
+            {
+                "section_title": "Relationships",
+                "paragraphs": [
+                    {
+                        "text": "Thorin is the leader of the Dwarves in his company and the heir to the kingship of Erebor. He develops a complicated relationship with Bilbo, whose loyalty and independent judgment sometimes conflict with Thorin's wishes."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "article_title": "Smaug",
+        "id": "smaug",
+        "sections": [
+            {
+                "section_title": "_",
+                "paragraphs": [
+                    {
+                        "text": "Smaug is a powerful and intelligent dragon who conquered the Dwarven kingdom beneath the Lonely Mountain and claimed its immense treasure. He is the principal antagonist of The Hobbit."
+                    }
+                ]
+            },
+            {
+                "section_title": "History",
+                "paragraphs": [
+                    {
+                        "text": "Smaug attacks Erebor, drives out its Dwarven inhabitants, and settles inside the Lonely Mountain among their treasure. The nearby town of Dale is also destroyed during his attack.",
+                        "id": 1,
+                        "book_spoiled": "hobbit",
+                        "chapter_spoils": 1
+                    },
+                    {
+                        "text": "When [[Bilbo]] and the Dwarves reach the Lonely Mountain, Bilbo enters the dragon's lair and speaks with Smaug. Their conversation reveals Smaug's pride, suspicion, and fascination with his treasure.",
+                        "id": 2,
+                        "book_spoiled": "hobbit",
+                        "chapter_spoils": 12
+                    },
+                    {
+                        "text": "Smaug discovers that strangers have entered the mountain and attacks Lake-town in retaliation. He is eventually killed by Bard, who uses his knowledge of the dragon's weakness.",
+                        "id": 3,
+                        "book_spoiled": "hobbit",
+                        "chapter_spoils": 14
+                    }
+                ]
+            },
+            {
+                "section_title": "Personality and Abilities",
+                "paragraphs": [
+                    {
+                        "text": "Smaug is cunning, boastful, and highly perceptive. He uses conversation and intimidation as readily as physical force, and his enormous size, strength, armored hide, and fiery breath make him exceptionally dangerous."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "article_title": "Frodo Baggins",
+        "id": "frodo",
+        "sections": [
+            {
+                "section_title": "_",
+                "paragraphs": [
+                    {
+                        "text": "Frodo Baggins is a Hobbit of the Shire and the nephew and heir of [[Bilbo Baggins]]. He becomes the Ring-bearer entrusted with carrying the One Ring away from the Shire and ultimately toward its destruction."
+                    }
+                ]
+            },
+            {
+                "section_title": "Biography",
+                "paragraphs": [
+                    {
+                        "text": "Frodo inherits Bag End and Bilbo's possessions when Bilbo leaves the Shire. Among these possessions is the mysterious Ring that Bilbo found beneath the Misty Mountains.",
+                        "id": 1,
+                        "book_spoiled": "fellowship",
+                        "chapter_spoils": 1
+                    },
+                    {
+                        "text": "[[Gandalf]] explains that the Ring is the One Ring created by [[Sauron]] and that it must be destroyed. Frodo agrees to leave the Shire rather than allow the Ring to be found there.",
+                        "id": 2,
+                        "book_spoiled": "fellowship",
+                        "chapter_spoils": 2
+                    },
+                    {
+                        "text": "Frodo travels with [[Sam]], Merry, and Pippin, eventually reaching Rivendell. At the Council of Elrond, he volunteers to take the Ring to Mordor.",
+                        "id": 3,
+                        "book_spoiled": "fellowship",
+                        "chapter_spoils": 2
+                    },
+                    {
+                        "text": "Frodo becomes the Ring-bearer of the Fellowship. The journey tests his endurance as the Ring's influence grows, and he increasingly depends on Sam's help.",
+                        "id": 4,
+                        "book_spoiled": "fellowship",
+                        "chapter_spoils": 10
+                    },
+                    {
+                        "text": "After the Fellowship is broken, Frodo and Sam continue toward Mordor with [[Gollum]] as their guide. Frodo struggles to trust Gollum while resisting the Ring's influence.",
+                        "id": 5,
+                        "book_spoiled": "two-towers",
+                        "chapter_spoils": 1
+                    },
+                    {
+                        "text": "The journey brings Frodo to the borders of Mordor, where the burden of the Ring has become increasingly difficult to resist. His fate and the Ring's final destruction are resolved in the concluding part of the story.",
+                        "id": 6
+                    }
+                ]
+            },
+            {
+                "section_title": "Personality",
+                "paragraphs": [
+                    {
+                        "text": "Frodo is thoughtful, compassionate, and willing to accept a burden for the sake of others. His journey is less a display of physical strength than a test of endurance, mercy, and resistance to corruption."
+                    }
+                ]
+            },
+            {
+                "section_title": "Relationships",
+                "paragraphs": [
+                    {
+                        "text": "Frodo is Bilbo's nephew and heir. Samwise Gamgee becomes his closest companion and most steadfast supporter during the journey to Mordor."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "article_title": "Samwise Gamgee",
+        "id": "sam",
+        "sections": [
+            {
+                "section_title": "_",
+                "paragraphs": [
+                    {
+                        "text": "Samwise Gamgee, usually called Sam, is a Hobbit from the Shire and [[Frodo Baggins]]'s gardener. He accompanies Frodo on the quest to destroy the One Ring and becomes his most loyal companion."
+                    }
+                ]
+            },
+            {
+                "section_title": "Biography",
+                "paragraphs": [
+                    {
+                        "text": "Sam is Frodo's gardener at Bag End and becomes involved in Frodo's journey after overhearing [[Gandalf]] and Frodo discussing the Ring. He is instructed to accompany Frodo when he leaves the Shire.",
+                        "id": 1,
+                        "book_spoiled": "fellowship",
+                        "chapter_spoils": 2
+                    },
+                    {
+                        "text": "Sam travels with Frodo through the dangers beyond the Shire and remains beside him after the Fellowship is formed. His loyalty helps Frodo continue when the burden of the Ring becomes difficult to bear.",
+                        "id": 2,
+                        "book_spoiled": "fellowship",
+                        "chapter_spoils": 10
+                    },
+                    {
+                        "text": "Sam and Frodo continue toward Mordor after the Fellowship breaks apart. Sam is suspicious of [[Gollum]] but agrees to keep him as their guide.",
+                        "id": 3,
+                        "book_spoiled": "two-towers",
+                        "chapter_spoils": 1
+                    },
+                    {
+                        "text": "When Frodo is incapacitated by Shelob, Sam takes the Ring to keep it from falling into enemy hands. He learns that Frodo has been carried away by Orcs and follows them, determined not to abandon his friend.",
+                        "id": 4,
+                        "book_spoiled": "two-towers",
+                        "chapter_spoils": 10
+                    }
+                ]
+            },
+            {
+                "section_title": "Personality",
+                "paragraphs": [
+                    {
+                        "text": "Sam is practical, humble, courageous, and deeply loyal. Although he often doubts himself, he repeatedly finds the strength to continue when Frodo needs him."
+                    }
+                ]
+            },
+            {
+                "section_title": "Relationships",
+                "paragraphs": [
+                    {
+                        "text": "Sam's friendship with Frodo is the defining relationship of his journey. He also has a strong attachment to the Shire and the ordinary life he hopes to return to."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "article_title": "Aragorn",
+        "id": "aragorn",
+        "sections": [
+            {
+                "section_title": "_",
+                "paragraphs": [
+                    {
+                        "text": "Aragorn is a Ranger of the North, known among the people of Bree as Strider. He is a descendant of the ancient kings of Men and becomes one of the principal leaders in the struggle against [[Sauron]]."
+                    }
+                ]
+            },
+            {
+                "section_title": "Biography",
+                "paragraphs": [
+                    {
+                        "text": "Aragorn meets the Hobbits at the Prancing Pony in Bree and offers to guide them toward Rivendell. [[Gandalf]] has arranged for him to help protect [[Frodo]] and the Ring.",
+                        "id": 1,
+                        "book_spoiled": "fellowship",
+                        "chapter_spoils": 10
+                    },
+                    {
+                        "text": "Aragorn joins the Fellowship of the Ring after the Council of Elrond. He helps guide the company through the wilderness and takes responsibility for the remaining members after Gandalf falls in Moria.",
+                        "id": 2,
+                        "book_spoiled": "fellowship",
+                        "chapter_spoils": 10
+                    },
+                    {
+                        "text": "After [[Boromir]]'s death and the capture of Merry and Pippin, Aragorn pursues the Orcs with [[Legolas]] and [[Gimli]]. Their pursuit brings them into contact with the Rohirrim.",
+                        "id": 3,
+                        "book_spoiled": "two-towers",
+                        "chapter_spoils": 1
+                    },
+                    {
+                        "text": "Aragorn increasingly accepts the responsibility of leadership. He becomes a central figure in the resistance against Sauron and works to unite those who oppose Mordor.",
+                        "id": 4,
+                        "book_spoiled": "two-towers",
+                        "chapter_spoils": 5
+                    }
+                ]
+            },
+            {
+                "section_title": "Personality and Abilities",
+                "paragraphs": [
+                    {
+                        "text": "Aragorn is experienced, patient, and capable in the wilderness. He is a skilled tracker and healer, a strong warrior, and a leader who earns the trust of others through his actions."
+                    }
+                ]
+            },
+            {
+                "section_title": "Relationships",
+                "paragraphs": [
+                    {
+                        "text": "Aragorn is a close ally of Gandalf and becomes a trusted companion of Legolas and Gimli. He loves Arwen, whose choice to share a mortal life with him is closely connected to his destiny."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "article_title": "Gollum",
+        "id": "gollum",
+        "sections": [
+            {
+                "section_title": "_",
+                "paragraphs": [
+                    {
+                        "text": "Gollum is a creature formerly known as Sméagol, a Hobbit-like being who was corrupted by the One Ring. He becomes obsessed with the Ring and refers to it as his 'precious'."
+                    }
+                ]
+            },
+            {
+                "section_title": "History",
+                "paragraphs": [
+                    {
+                        "text": "Sméagol obtains the Ring after his friend Déagol discovers it while fishing. Sméagol murders Déagol to take it and eventually leaves his community, retreating into the Misty Mountains.",
+                        "id": 1,
+                        "book_spoiled": "fellowship",
+                        "chapter_spoils": 2
+                    },
+                    {
+                        "text": "The Ring greatly extends Sméagol's life while twisting his body and mind. Over centuries, he becomes the creature known as Gollum and loses his former life.",
+                        "id": 2,
+                        "book_spoiled": "fellowship",
+                        "chapter_spoils": 2
+                    },
+                    {
+                        "text": "Gollum encounters [[Bilbo]] beneath the Misty Mountains and challenges him to a riddle game. Bilbo escapes with the Ring, leaving Gollum without his most treasured possession.",
+                        "id": 3,
+                        "book_spoiled": "hobbit",
+                        "chapter_spoils": 5
+                    },
+                    {
+                        "text": "Gollum is eventually captured by [[Sauron]]'s servants and questioned about the Ring. Information he gives helps Sauron learn that the Ring has been found and is connected to the Shire.",
+                        "id": 4,
+                        "book_spoiled": "fellowship",
+                        "chapter_spoils": 2
+                    },
+                    {
+                        "text": "Gollum follows [[Frodo]] and [[Sam]] and becomes their guide toward Mordor. His divided feelings toward the Ring and his treatment by Frodo and Sam shape the danger he poses to them.",
+                        "id": 5,
+                        "book_spoiled": "two-towers",
+                        "chapter_spoils": 1
+                    }
+                ]
+            },
+            {
+                "section_title": "Personality",
+                "paragraphs": [
+                    {
+                        "text": "Gollum is suspicious, secretive, and deeply divided by the Ring's influence. He can show genuine affection and remorse, but his obsession repeatedly draws him toward betrayal."
+                    }
+                ]
+            },
+            {
+                "section_title": "Relationships",
+                "paragraphs": [
+                    {
+                        "text": "Gollum's relationship with the One Ring dominates his existence. He develops a complicated connection with Frodo, who sometimes treats him with pity, and with Sam, who distrusts him."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "article_title": "Legolas",
+        "id": "legolas",
+        "sections": [
+            {
+                "section_title": "_",
+                "paragraphs": [
+                    {
+                        "text": "Legolas is an Elf of the Woodland Realm and a member of the Fellowship of the Ring. He is a skilled archer and becomes a close companion of [[Aragorn]] and [[Gimli]]."
+                    }
+                ]
+            },
+            {
+                "section_title": "Biography",
+                "paragraphs": [
+                    {
+                        "text": "Legolas represents the Elves at the Council of Elrond and joins the Fellowship to help destroy the One Ring.",
+                        "id": 1,
+                        "book_spoiled": "fellowship",
+                        "chapter_spoils": 2
+                    },
+                    {
+                        "text": "During the journey, Legolas uses his keen eyesight, agility, and archery to help protect the Fellowship. After the company breaks apart, he travels with Aragorn and Gimli in pursuit of the Orcs who captured Merry and Pippin.",
+                        "id": 2,
+                        "book_spoiled": "two-towers",
+                        "chapter_spoils": 1
+                    }
+                ]
+            },
+            {
+                "section_title": "Personality and Abilities",
+                "paragraphs": [
+                    {
+                        "text": "Legolas is observant, agile, and exceptionally skilled with a bow. His long life gives him a perspective different from that of the mortal members of the Fellowship."
+                    }
+                ]
+            },
+            {
+                "section_title": "Relationships",
+                "paragraphs": [
+                    {
+                        "text": "Legolas develops a close friendship with Gimli despite the historic distrust between Elves and Dwarves. He also becomes a loyal companion of Aragorn."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "article_title": "Gimli",
+        "id": "gimli",
+        "sections": [
+            {
+                "section_title": "_",
+                "paragraphs": [
+                    {
+                        "text": "Gimli is a Dwarf warrior and a member of the Fellowship of the Ring. He is the son of Glóin, one of the Dwarves who accompanied [[Bilbo]] on the quest to the Lonely Mountain."
+                    }
+                ]
+            },
+            {
+                "section_title": "Biography",
+                "paragraphs": [
+                    {
+                        "text": "Gimli attends the Council of Elrond as a representative of the Dwarves and joins the Fellowship to help destroy the One Ring.",
+                        "id": 1,
+                        "book_spoiled": "fellowship",
+                        "chapter_spoils": 2
+                    },
+                    {
+                        "text": "Gimli travels with the Fellowship through Moria and Lothlórien. After the Fellowship breaks apart, he accompanies [[Aragorn]] and [[Legolas]] in pursuit of the Orcs who captured Merry and Pippin.",
+                        "id": 2,
+                        "book_spoiled": "two-towers",
+                        "chapter_spoils": 1
+                    }
+                ]
+            },
+            {
+                "section_title": "Personality and Abilities",
+                "paragraphs": [
+                    {
+                        "text": "Gimli is courageous, stubborn, proud of his people, and a formidable fighter with an axe. He often speaks bluntly but proves himself a dependable companion."
+                    }
+                ]
+            },
+            {
+                "section_title": "Relationships",
+                "paragraphs": [
+                    {
+                        "text": "Gimli's friendship with Legolas grows despite the traditional suspicion between their peoples. Their companionship becomes an important example of cooperation between Elves and Dwarves."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "article_title": "Boromir",
+        "id": "boromir",
+        "sections": [
+            {
+                "section_title": "_",
+                "paragraphs": [
+                    {
+                        "text": "Boromir is the eldest son of Denethor, Steward of Gondor, and a member of the Fellowship of the Ring. He seeks to defend Gondor from [[Sauron]]'s forces."
+                    }
+                ]
+            },
+            {
+                "section_title": "Biography",
+                "paragraphs": [
+                    {
+                        "text": "Boromir travels to Rivendell after receiving a prophetic message concerning a weapon connected to Isildur's line. At the Council of Elrond, he argues that the power of the Ring might be used against Sauron.",
+                        "id": 1,
+                        "book_spoiled": "fellowship",
+                        "chapter_spoils": 2
+                    },
+                    {
+                        "text": "Boromir joins the Fellowship and travels south with the others. As the journey continues, the Ring's influence and his concern for Gondor place him in conflict with [[Frodo]].",
+                        "id": 2,
+                        "book_spoiled": "fellowship",
+                        "chapter_spoils": 10
+                    },
+                    {
+                        "text": "Boromir attempts to take the Ring from Frodo, but soon regrets his actions. He defends Merry and Pippin from the Orcs and dies fighting to protect them.",
+                        "id": 3,
+                        "book_spoiled": "fellowship",
+                        "chapter_spoils": 10
+                    }
+                ]
+            },
+            {
+                "section_title": "Personality",
+                "paragraphs": [
+                    {
+                        "text": "Boromir is brave, proud, and devoted to Gondor. His desire to save his people is sincere, but his desperation makes him vulnerable to the Ring's temptation."
+                    }
+                ]
+            },
+            {
+                "section_title": "Relationships",
+                "paragraphs": [
+                    {
+                        "text": "Boromir is the elder brother of Faramir and the son of Denethor. He respects [[Aragorn]]'s abilities but struggles with the idea of accepting him as a king."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "article_title": "Sauron",
+        "id": "sauron",
+        "sections": [
+            {
+                "section_title": "_",
+                "paragraphs": [
+                    {
+                        "text": "Sauron is the Dark Lord who forged [[The One Ring]] and seeks to dominate the peoples of Middle-earth. Though he is not usually seen directly, his power and influence drive the central conflict of The Lord of the Rings."
+                    }
+                ]
+            },
+            {
+                "section_title": "History",
+                "paragraphs": [
+                    {
+                        "text": "Sauron forges the One Ring in the fires of Mount Doom, placing much of his own power into it. Through the Ring, he seeks to control the other Rings of Power and dominate their bearers.",
+                        "id": 1,
+                        "book_spoiled": "fellowship",
+                        "chapter_spoils": 2
+                    },
+                    {
+                        "text": "Sauron is defeated in the War of the Last Alliance, and the Ring is taken from him. Because the Ring is not destroyed, Sauron is not permanently defeated and his power can eventually return.",
+                        "id": 2,
+                        "book_spoiled": "fellowship",
+                        "chapter_spoils": 14
+                    },
+                    {
+                        "text": "Sauron rebuilds his strength and searches for the One Ring. Through his servants and the power of Mordor, he threatens the free peoples of Middle-earth.",
+                        "id": 3,
+                        "book_spoiled": "fellowship",
+                        "chapter_spoils": 2
+                    }
+                ]
+            },
+            {
+                "section_title": "Powers and Influence",
+                "paragraphs": [
+                    {
+                        "text": "Sauron's power is bound to the One Ring, which contains a great part of his strength. He commands armies and servants, uses fear and manipulation, and seeks to bend others to his will."
+                    }
+                ]
+            },
+            {
+                "section_title": "Relationships",
+                "paragraphs": [
+                    {
+                        "text": "Sauron is the master of the forces of Mordor and the creator of the One Ring. His struggle with the peoples of Middle-earth is central to the history of the Second and Third Ages."
                     }
                 ]
             }
